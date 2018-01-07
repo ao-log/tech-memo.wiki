@@ -36,6 +36,30 @@ Input target host name: localhost
  + .rspec
 ```
 
+# sudo
+
+### spec ファイルを通して無効
+
+ファイルの先頭に下記の行を記述。
+
+```
+set :disable_sudo, true
+```
+
+### テストケースごと。
+
+```
+describe command('whoami') do
+  let(:disable_sudo) { true }
+  its(:stdout) { should match 'username' }
+end
+
+describe command('gem list') do
+  let(:sudo_options) { '-u username -i' }
+  its(:stdout) { should contain('bundler') }
+end
+```
+
 # TODO
 
 * ロールごと
