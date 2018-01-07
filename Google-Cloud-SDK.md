@@ -1,5 +1,3 @@
-清書したものはQiitaで公開。
-
 
 Google Cloud Platform を使用する際、Web ブラウザ上からだけではなく、コマンドラインから出来ると何かと便利。Cloud SDK を使用すれば実現できます。ここでは、Compute Engine のインスタンスを作成するまでの手順を示します。
 
@@ -35,7 +33,7 @@ Google Cloud Platform を使用する際、Web ブラウザ上からだけでは
 ```$ gcloud components install kubectl```
 
 
-# gcloud コマンド
+# gcloud コマンドによるインスタンスの作成
 
 インスタンスを作成する手順をざっくりと示します。なお、gcloud コマンドの詳細は公式リファレンスをご参照ください。
 
@@ -101,7 +99,7 @@ n1-highcpu-32   us-central1-f           32    28.80
 
 ### インスタンスの作成
 
-次のコマンドでインスタンスを作成します。イメーズは centos-7 、マシンタイプは最小の f1-micro を指定しています。ディスクサイズ無指定時は10GBとなります。
+次のコマンドでインスタンスを作成します。イメージは centos-7 、マシンタイプは最小の f1-micro を指定しています。ディスクサイズ無指定時は10GBとなります。
 
 ```
 $ gcloud compute instances create インスタンス名 ¥
@@ -110,16 +108,24 @@ $ gcloud compute instances create インスタンス名 ¥
   --machine-type f1-micro
 ```
 
-
 ※ --image エイリアスも使えるのですが、将来削除予定とワーニングが出力されます。
 
 ```
 WARNING: Image aliases are deprecated and will be removed in a future version. Please use --image-family=centos-7 and --image-project=centos-cloud instead.
 ```
 
+ちなみに作成にかかる時間を time コマンドで計測すると 16 秒ほどでした。
+
+```
+real	0m16.389s
+user	0m0.620s
+sys	0m0.131s
+```
+
+
 ### インスタンスへのログイン
 
-次のコマンドでインスタンスへのログインができます。
+インスタンスができたのでログインしてみましょう。次のコマンドでログインできます。
 
 ```
 $ gcloud compute ssh インスタンス名
@@ -127,7 +133,7 @@ $ gcloud compute ssh インスタンス名
 
 ### インスタンスへのオペレーション
 
-インスタンスを作成した後によく使用するコマンドです。
+インスタンスの利用状況確認、起動、停止、削除などのオペレーションも、gcloud コマンドを通してできます。
 
 ##### 利用状況の確認
 
@@ -161,6 +167,7 @@ $ gcloud compute instances stop インスタンス名
 ```
 $ gcloud compute instances delete インスタンス名
 ```
+
 
 
 ##### ネットワークに関連する設定の情報取得
