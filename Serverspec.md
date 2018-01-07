@@ -35,3 +35,11 @@ Input target host name: localhost
  + Rakefile
  + .rspec
 ```
+
+# TODO
+
+* ロールごと
+* CPU数のカウント
+* sudo, ssh のコントロール
+
+
