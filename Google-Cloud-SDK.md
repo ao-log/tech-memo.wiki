@@ -1,7 +1,7 @@
 清書したものはQiitaで公開。
 
-Google Cloud Platform を使用する際、Web ブラウザ上からだけではなく、コマンドラインから出来ると何かと便利。
-Cloud SDK を使用すれば実現できます。ここでは、Compute Engine のインスタンスを起動するまでの手順を示します。
+
+Google Cloud Platform を使用する際、Web ブラウザ上からだけではなく、コマンドラインから出来ると何かと便利。Cloud SDK を使用すれば実現できます。ここでは、Compute Engine のインスタンスを作成するまでの手順を示します。
 
 # Cloud SDK のインストール
 
@@ -19,7 +19,7 @@ Cloud SDK を使用すれば実現できます。ここでは、Compute Engine �
 
 # 利用できるコンポーネント
 
-次のツールがデフォルトで用意されています。
+次のツールがデフォルトで用意されています。gcloud も、もちろん入っています。
 * gcloud
 * bq
 * gsutil
@@ -30,7 +30,7 @@ Cloud SDK を使用すれば実現できます。ここでは、Compute Engine �
 
 ```$ gcloud components list```
 
-例えば、kubectl をインストールするには、次のコマンドを実行します。
+脱線しますが、例えば kubectl をインストールするには、次のコマンドを実行します。
 
 ```$ gcloud components install kubectl```
 
@@ -62,7 +62,7 @@ $ gcloud config set project プロジェクト名
 
 次のコマンドで利用できるゾーンの一覧を確認します。
 
-```
+```shell-session
 $ gcloud compute zones list
 NAME                    REGION                STATUS  NEXT_MAINTENANCE  TURNDOWN_DATE
 asia-east1-b            asia-east1            UP
@@ -76,9 +76,12 @@ asia-east1-a            asia-east1            UP
 $ gcloud config set compute/zone ゾーン名
 ```
 
-##### 起動イメージとマシンタイプの確認
+##### イメージとマシンタイプの確認
 
-```
+利用できるイメージをマシンタイプを確認します。
+
+```shell-session
+
 $ gcloud compute images list
 NAME                                                  PROJECT            FAMILY                            DEPRECATED  STATUS
 centos-6-v20180104                                    centos-cloud       centos-6                                      READY
@@ -86,8 +89,8 @@ centos-7-v20180104                                    centos-cloud       centos-
 ...
 ```
 
-```
-$ gcloud compute machine-types list | head
+```shell-session
+$ gcloud compute machine-types list
 NAME            ZONE                    CPUS  MEMORY_GB  DEPRECATED
 f1-micro        us-central1-f           1     0.60
 g1-small        us-central1-f           1     1.70
@@ -98,16 +101,15 @@ n1-highcpu-32   us-central1-f           32    28.80
 
 ### インスタンスの作成
 
-次のコマンドでインスタンスを作成します。
+次のコマンドでインスタンスを作成します。イメーズは centos-7 、マシンタイプは最小の f1-micro を指定しています。ディスクサイズ無指定時は10GBとなります。
 
 ```
-gcloud compute instances create インスタンス名 ¥
+$ gcloud compute instances create インスタンス名 ¥
   --image-family centos-7 ¥
-  --image-project=centos-cloud ¥
+  --image-project centos-cloud ¥
   --machine-type f1-micro
 ```
 
-ディスクサイズ無指定時は10GBとなります。
 
 ※ --image エイリアスも使えるのですが、将来削除予定とワーニングが出力されます。
 
@@ -125,9 +127,11 @@ $ gcloud compute ssh インスタンス名
 
 ### インスタンスへのオペレーション
 
+インスタンスを作成した後によく使用するコマンドです。
+
 ##### 利用状況の確認
 
-```
+```shell-session
 # インスタンスの一覧
 $ gcloud compute instances list
 NAME           ZONE           MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP    STATUS
@@ -142,15 +146,22 @@ asia-northeast1       0/8   0/2048    0/8        0/1                 UP
 ...
 ```
 
-###### インスタンスの起動停止
+##### インスタンスの起動停止
 
-```
+```shell-session
 # インスタンスの起動
 $ gcloud compute instances start インスタンス名
 
 # インスタンスの停止
 $ gcloud compute instances stop インスタンス名
 ```
+
+##### インスタンスの削除
+
+```
+$ gcloud compute instances delete インスタンス名
+```
+
 
 ##### ネットワークに関連する設定の情報取得
 
