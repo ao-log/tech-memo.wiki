@@ -27,13 +27,17 @@ Cloud SDK を使用すれば実現できます。ここでは、Compute Engine �
 [参考：Google Cloud SDK](https://cloud.google.com/sdk/docs/overview?hl=ja)
 
 現在のコンポーネントインストール状況を確認するには、次のコマンドを実行します。
+
 ```$ gcloud components list```
 
 例えば、kubectl をインストールするには、次のコマンドを実行します。
+
 ```$ gcloud components install kubectl```
 
 
 # gcloud コマンド
+
+インスタンスを作成する手順をざっくりと示します。なお、gcloud コマンドの詳細は公式リファレンスをご参照ください。
 
 [参考：gcloudリファレンス](https://cloud.google.com/sdk/gcloud/reference/)
 
@@ -46,7 +50,7 @@ gcloud コマンドのコンフィグを確認するには次のコマンドを�
 $ gcloud config list
 ```
 
-・プロジェクトの設定
+##### プロジェクトの設定
 
 もし、プロジェクトが別のものになっていた場合は、次のコマンドでセットします。
 
@@ -54,7 +58,7 @@ $ gcloud config list
 $ gcloud config set project プロジェクト名
 ```
 
-・ゾーンの設定
+##### ゾーンの設定
 
 次のコマンドで利用できるゾーンの一覧を確認します。
 
@@ -72,7 +76,7 @@ asia-east1-a            asia-east1            UP
 $ gcloud config set compute/zone ゾーン名
 ```
 
-・起動イメージとマシンタイプの確認
+##### 起動イメージとマシンタイプの確認
 
 ```
 $ gcloud compute images list
@@ -103,6 +107,8 @@ gcloud compute instances create インスタンス名 ¥
   --machine-type f1-micro
 ```
 
+ディスクサイズ無指定時は10GBとなります。
+
 ※ --image エイリアスも使えるのですが、将来削除予定とワーニングが出力されます。
 
 ```
@@ -111,14 +117,58 @@ WARNING: Image aliases are deprecated and will be removed in a future version. P
 
 ### インスタンスへのログイン
 
+次のコマンドでインスタンスへのログインができます。
+
 ```
 $ gcloud compute ssh インスタンス名
 ```
 
+### インスタンスへのオペレーション
+
+##### 利用状況の確認
+
+```
+# インスタンスの一覧
+$ gcloud compute instances list
+NAME           ZONE           MACHINE_TYPE  PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP    STATUS
+test-instance  us-central1-a  f1-micro                   10.128.0.2   35.x.x.x       RUNNING
+...
+
+# リージョンごとの利用状況
+$ gcloud compute regions list
+NAME                  CPUS  DISKS_GB  ADDRESSES  RESERVED_ADDRESSES  STATUS  TURNDOWN_DATE
+asia-east1            0/8   0/2048    0/8        0/1                 UP
+asia-northeast1       0/8   0/2048    0/8        0/1                 UP
+...
+```
+
+###### インスタンスの起動停止
+
+```
+# インスタンスの起動
+$ gcloud compute instances start インスタンス名
+
+# インスタンスの停止
+$ gcloud compute instances stop インスタンス名
+```
+
+##### ネットワークに関連する設定の情報取得
+
+```
+# ファイアウォールルール
+$ gcloud compute firewall-rules list
+
+# http(tcp:80ポート)を許可
+$ gcloud compute firewall-rules create allow-http --description "Incoming http allowed." --allow tcp:80 
+
+# サブネット一覧
+$ gcloud compute networks subnets list
+```
+
+[ネットワークとファイアウォールの使用](https://cloud.google.com/compute/docs/networking?hl=ja)
+[ファイアウォールルールの使用](https://cloud.google.com/compute/docs/vpc/using-firewalls?hl=ja)
 
 # その他の雑多なメモ
-
-
 
 ## gcloud 環境設定、認証周り
 
@@ -139,39 +189,4 @@ $ gcloud auth application-default print-access-token
 
 # プロジェクト一覧の表示
 $ gcloud projects list
-```
-
-### gcloud compute
-
-・利用状況
-
-```
-$ gcloud compute regions list
-NAME                  CPUS  DISKS_GB  ADDRESSES  RESERVED_ADDRESSES  STATUS  TURNDOWN_DATE
-asia-east1            0/8   0/2048    0/8        0/1                 UP
-asia-northeast1       0/8   0/2048    0/8        0/1                 UP
-...
-
-# インスタンスの一覧
-$ gcloud compute instances list
-```
-
-インスタンスの起動停止
-
-```
-# インスタンスの起動
-$ gcloud compute instances start インスタンス名
-
-# インスタンスの停止
-$ gcloud compute instances stop インスタンス名
-```
-
-ネットワークに関連する設定の情報取得
-
-```
-# ファイアウォールルール
-$ gcloud compute firewall-rules list
-
-# サブネット一覧
-$ gcloud compute networks subnets list
 ```
