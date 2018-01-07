@@ -1,0 +1,37 @@
+
+
+# 前提
+
+rake が必要
+
+# インストール
+
+```$ gem install serverspec```
+
+# 初期設定
+
+```
+$ serverspec-init 
+Select OS type:
+
+  1) UN*X
+  2) Windows
+
+Select number: 1
+
+Select a backend type:
+
+  1) SSH
+  2) Exec (local)
+
+Select number: 1
+
+Vagrant instance y/n: n
+Input target host name: localhost
+ + spec/
+ + spec/localhost/
+ + spec/localhost/sample_spec.rb
+ + spec/spec_helper.rb
+ + Rakefile
+ + .rspec
+```
