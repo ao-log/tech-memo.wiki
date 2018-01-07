@@ -60,6 +60,13 @@ describe command('gem list') do
 end
 ```
 
+# ロールごとの実行
+
+### 1 台ずつ
+
+$ rake serverspec:instance-1
+
+
 # TODO
 
 * ロールごと
