@@ -40,6 +40,6 @@ https://prometheus.io/assets/architecture.svg
 
 Prometheus は信頼性に重きを置いてデザインされている。例えば、停止中にすぐ問題に気づけるように。Prometheus server はスタンドアローンで、ネットワークストレージ、他のリモートサービスに依存しない。インフラの他の部分が壊れても、Prometheus 部分は信用できる。セットアップするために、高価なインフラも不要である。
 
-# When does it not fit?
+##### When does it not fit?
 
 Prometheus は信頼性に価値を置いています。障害中でもシステムの統計情報を見ることができます。100%の精度を求めるのであれば、例えば課金。Prometheus は良い選択ではありません。収集されtデータが詳細で十分でないためです。課金用のデータ分析は他のシステムを使うのが適していて、Prometheus は残りのモニタリングを担うのが最良です。
