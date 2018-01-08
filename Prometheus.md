@@ -5,6 +5,8 @@
 # TODO
 
 * Graphana
+https://prometheus.io/docs/visualization/grafana/
 * クエリの書き方
+https://prometheus.io/docs/prometheus/latest/querying/basics/
 * グラフで対象サーバの選び方、グルーピング
 * alertmanager との連携
