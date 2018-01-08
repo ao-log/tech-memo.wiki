@@ -4,8 +4,16 @@ Welcome to the tech-memo wiki!
 
 [[GitHub]]
 
+# Cloud Computing
+
 [[Google Cloud Platform]]
 
+# Infrastructure as a Code, Monitoring
+
 [[Serverspec]]
+
+[[Prometheus]]
+
+# Language
 
 [[Ruby]]
