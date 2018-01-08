@@ -1,1 +1,1 @@
-[[Prometheus - install]]
+[[Prometheus:install]]
