@@ -177,6 +177,13 @@ $ gcloud compute instances stop インスタンス名
 $ gcloud compute instances delete インスタンス名
 ```
 
+### ファイルの送受信
+
+gcloud compute scp を使います。
+
+```
+$ gcloud compute scp ~/Downloads/prometheus-2.0.0.linux-amd64.tar.gz instance-1:~/
+```
 
 
 ##### ネットワークに関連する設定の情報取得
