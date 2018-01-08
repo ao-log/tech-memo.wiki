@@ -2,6 +2,8 @@
 
 [[Prometheus-公式ヘルプの翻訳]]
 
+[[Prometheus-クエリ]]
+
 # TODO
 
 * Graphana
