@@ -1,8 +1,6 @@
 Welcome to the tech-memo wiki!
 
-[[Git]]
-
-[[GitHub]]
+[[Git]] / [[GitHub]]
 
 # Cloud Computing
 
@@ -10,9 +8,11 @@ Welcome to the tech-memo wiki!
 
 # Infrastructure as a Code, Monitoring
 
-[[Serverspec]]
+[[Serverspec]] / [[Prometheus]]
 
-[[Prometheus]]
+# OS
+
+[[Linux]]
 
 # Language
 
