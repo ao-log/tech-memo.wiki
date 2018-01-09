@@ -101,3 +101,4 @@ https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/sy
 
 [Qiita:Systemd メモ書き](https://qiita.com/a_yasui/items/f2d8b57aa616e523ede4)
 
+[Qiita:Systemdを使ってさくっと自作コマンドをサービス化してみる] https://qiita.com/DQNEO/items/0b5d0bc5d3cf407cb7ff
