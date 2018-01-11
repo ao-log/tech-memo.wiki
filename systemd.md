@@ -18,6 +18,7 @@ systemd ではシステムの起動を「Unit」によって実施する。「Un
 いわば、ランレベル。
 
 |ランレベル|target|説明|
+|---|---|---|
 |0|poweroff.target|システム停止|
 |1|rescue.target|シングルユーザーモード|
 |2,3,4|multi-user.target|マルチユーザーモード|
