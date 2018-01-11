@@ -4,6 +4,55 @@
 
 RHEL7
 
+# 概要
+
+systemd ではシステムの起動を「Unit」によって実施する。「Unit」には様々なタイプがあるが、管理者が主に設定するのは「service」タイプのUnitとなる。
+
+|拡張子|説明|
+|---|---|
+|service|サービス|
+|target|複数のUnitをグループ化（ランレベルの単位）|
+
+# ターゲット
+
+いわば、ランレベル。
+
+|ランレベル|target|説明|
+|0|poweroff.target|システム停止|
+|1|rescue.target|シングルユーザーモード|
+|2,3,4|multi-user.target|マルチユーザーモード|
+|5|graphical.target|GUIモード|
+|6|reboot.target|システム再起動|
+|-|emergency.target|緊急モード|
+
+システムのデフォルトは、multi-user.target もしくは graphical.target とする。表示方法、変更方法は下記の通り。
+
+|コマンド|説明|
+|---|---|
+|systemctl get-default|デフォルトターゲットの表示|
+|systemctl set-default|デフォルトターゲットの変更|
+
+システムのシャットダウンは systemctl を使って行うこともできる。target を変更するという発想になっている。
+
+|コマンド|説明|
+|---|---|
+|systemctl poweroff|シャットダウンして電源を切る（ログインしているユーザに通知も送る）|
+|systemctl reboot|再起動|
+
+# ターゲットごとの Unit
+
+OS を起動した時に、どのサービスを起動するかに関心がある場合がほとんど。サービスを enable にすると該当 target の下にシンボリックリンクが作成される仕組み。disable にするとリンクが削除される。
+
+```
+$ ls /etc/systemd/system/multi-user.target.wants/
+NetworkManager.service  google-accounts-daemon.service       google-startup-scripts.service    rsyslog.service
+acpid.service           google-clock-skew-daemon.service     ntpd.service                      sshd.service
+auditd.service          google-instance-setup.service        postfix.service                   tuned.service
+chronyd.service         google-ip-forwarding-daemon.service  prometheus-node_exporter.service  yum-cron.service
+crond.service           google-network-setup.service         prometheus.service
+expand-root.service     google-shutdown-scripts.service      remote-fs.target
+```
+
 # systemctl
 
 ・サービス一覧
@@ -32,30 +81,26 @@ RHEL7
 |systemctl restart サービス名|サービスの再起動|
 |systemctl daemon-reload|設定の再読み込み|
 
-・ターゲット
-
-|コマンド|説明|
-|---|---|
-|systemctl get-default|デフォルトターゲットの表示|
-|systemctl set-default|デフォルトターゲットの変更|
-
-他にもレスキューモードに入ることもできるみたい。
-
-・システムのシャットダウン
-
-|コマンド|説明|
-|---|---|
-|systemctl poweroff|シャットダウンして電源を切る（ログインしているユーザに通知も送る）|
-|systemctl reboot|再起動|
-|shutdown --halt +m|マシンの電源を切らずにシャットダウン。一定の遅延後(m分後)にシャットダウン|
-
 # 自作サービス
 
 ## ユニットファイルの場所とファイル名
 
-/etc/systemd/system/ ディレクトリーは、システム管理者が作成するか、またはカスタマイズするユニットファイル用に予約されます。ユニットファイル名は以下のフォーマットを使用します。
+Unit の定義ファイルは下記表の場所にある。
+
+|パス|説明|
+|---|---|
+|/usr/lib/systemd/system|パッケージで配布されたUnitファイルの配置場所|
+|/etc/systemd/system|主にユーザ作成のUnit置き場。上記ディレクトリよりも優先される|
+
 ```unit_name.type_extension```
-サービスなので、unit_name.service になります。
+
+サービスなので、unit_name.service となる。
+
+既存サービスのファイルを確認するには下記コマンドを実行する。
+
+```
+systemctl cat サービス名
+```
 
 ## ユニットファイルの構造
 
@@ -101,3 +146,5 @@ RHEL7
 [Qiita:Systemd メモ書き](https://qiita.com/a_yasui/items/f2d8b57aa616e523ede4)
 
 [Qiita:Systemdを使ってさくっと自作コマンドをサービス化してみる](https://qiita.com/DQNEO/items/0b5d0bc5d3cf407cb7ff)
+
+[書籍:プロのためのLinuxシステム構築・運用技術](https://www.amazon.co.jp/%E3%83%97%E3%83%AD%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE-Linux%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E6%A7%8B%E7%AF%89%E3%83%BB%E9%81%8B%E7%94%A8%E6%8A%80%E8%A1%93-Software-Design-plus/dp/4774145017)
