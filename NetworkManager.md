@@ -41,6 +41,6 @@ IPv4 アドレス変更
 
 # 参考
 
-[NETWORKMANAGER のコマンドラインツール NMCLI の使用](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/networking_guide/sec-Using_the_NetworkManager_Command_Line_Tool_nmcli)
+[RHEL:NETWORKMANAGER のコマンドラインツール NMCLI の使用](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/networking_guide/sec-Using_the_NetworkManager_Command_Line_Tool_nmcli)
 
-[nmcliで仮想ブリッジ作成](http://enakai00.hatenablog.com/entry/20141121/1416551748)
+[めもめも:nmcliで仮想ブリッジ作成](http://enakai00.hatenablog.com/entry/20141121/1416551748)
