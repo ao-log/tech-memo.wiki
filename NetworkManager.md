@@ -39,7 +39,7 @@ IPv4 アドレス変更
 # nmcli con mod コネクション名 -ipv4.gateway 192.168.0.254
 ```
 
-
+# 参考
 
 [NETWORKMANAGER のコマンドラインツール NMCLI の使用](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/networking_guide/sec-Using_the_NetworkManager_Command_Line_Tool_nmcli)
 
