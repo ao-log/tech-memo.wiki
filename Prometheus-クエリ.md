@@ -6,7 +6,7 @@ https://prometheus.io/docs/prometheus/latest/configuration/configuration/#<stati
 
 任意の名前のラベルをつけられる。role、service, stage などが分かりやすいか。
 
-```
+```yaml
   - job_name: node
     static_configs:
       - targets: ['localhost:9100']
