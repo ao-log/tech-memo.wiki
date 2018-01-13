@@ -1,3 +1,4 @@
+### source
 
 ##### validates
 
@@ -34,8 +35,26 @@ $ rails console
 > first_user.microposts
 ```
 
+### rails db
+
+```
+# DB 作成
+$ rails db:create
+
+# マイグレート
+$ rails db:migrate
+
+# ロールバック
+$ rails db:rollback
+
+# マイグレート状況の確認
+$ rake db:migrate:status
+```
+
 # 参考
 
 [Active Record バリデーション](https://railsguides.jp/active_record_validations.html)
 
 [Active Record の関連付け](https://railsguides.jp/association_basics.html#belongs-to%E9%96%A2%E9%80%A3%E4%BB%98%E3%81%91)
+
+[Qiita:rails generate migrationコマンドまとめ](https://qiita.com/zaru/items/cde2c46b6126867a1a64)
