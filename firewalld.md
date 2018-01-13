@@ -36,7 +36,7 @@ trusted (active)
 なお、サービスを定義したファイルは、```/usr/lib/firewalld/services/``` にある。例えば、http の場合は以下の通り。
 
 ```
-]# cat /usr/lib/firewalld/services/http.xml 
+$ cat /usr/lib/firewalld/services/http.xml 
 <?xml version="1.0" encoding="utf-8"?>
 <service>
   <short>WWW (HTTP)</short>
@@ -53,3 +53,8 @@ trusted (active)
 # firewall-cmd --permenent --zone=public --add-rich-rule="rule family=ipv4 source address=[SRC ADDRESS] port port=500 protocol=udp accept"
 ```
 
+##### 設定の反映
+
+```
+# firewall-cmd --reload
+```
