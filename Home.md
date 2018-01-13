@@ -16,4 +16,4 @@ Welcome to the tech-memo wiki!
 
 # Language
 
-[[Ruby]]
+[[Ruby]] / [[Rails]]
