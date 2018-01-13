@@ -1,1 +1,3 @@
+[[Rails-railsコマンド]]
+
 [[Rails-model]]
