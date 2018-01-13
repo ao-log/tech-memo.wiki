@@ -1,18 +1,22 @@
 Welcome to the tech-memo wiki!
 
-[[Git]] / [[GitHub]]
-
-# Cloud Computing
+## Cloud Computing
 
 [[Google Cloud Platform]]
 
-# Infrastructure as a Code, Monitoring
+## Infrastructure
+
+[[Docker]]
 
 [[Serverspec]] / [[Prometheus]]
 
-# OS
+## OS
 
 [[Linux]]
+
+## tools
+
+[[Git]] / [[GitHub]]
 
 # Language
 
