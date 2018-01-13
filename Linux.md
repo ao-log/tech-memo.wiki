@@ -2,6 +2,8 @@
 
 [[systemd]] / [[NetworkManager]] / [[firewalld]]
 
+[[logrotate]]
+
 ## Network Services
 
 [[chrony]] / [[bind9]]
