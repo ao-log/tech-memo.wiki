@@ -1,3 +1,5 @@
+## firewall-cmd
+
 ##### デフォルトゾーンの設定変更
 
 ```
@@ -58,3 +60,7 @@ $ cat /usr/lib/firewalld/services/http.xml
 ```
 # firewall-cmd --reload
 ```
+
+# 参考
+
+[ファイアウォールの使用](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/security_guide/sec-using_firewalls)
