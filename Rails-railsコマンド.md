@@ -32,6 +32,12 @@ $ rails generate controller StaticPages home help
 $ rails db:migrate
 ```
 
+### test
+
+```
+$ rails test
+```
+
 ### console
 
 ```
