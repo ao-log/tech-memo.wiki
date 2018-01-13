@@ -1,11 +1,11 @@
-[[systemd]]
+# Admin
 
-[[NetworkManager]]
+[[systemd]] / [[NetworkManager]] / [[firewalld]]
 
-[[firewalld]]
+# Network Services
 
-[[chrony]]
+[[chrony]] / [[bind9]]
 
-[[bind9]]
+# Commands
 
 [[sar]]
