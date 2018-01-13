@@ -10,7 +10,7 @@ https://prometheus.io/download/
 
 [参考](https://prometheus.io/docs/introduction/first_steps/)
 
-```
+```shell
 $ tar zxvf ~/prometheus-2.0.0.linux-amd64.tar.gz
 $ cd prometheus-*
 ```
@@ -36,7 +36,7 @@ $ ./node_exporter
 
 prometheus.yml に監視対象を記述する。
 
-```
+```yaml
   - job_name: node
     static_configs:
       - targets: ['localhost:9100']
