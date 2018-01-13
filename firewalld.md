@@ -1,6 +1,8 @@
 ## firewall-cmd
 
-##### デフォルトゾーンの設定変更
+### 設定確認
+
+##### デフォルトゾーンのみ
 
 ```
 # firewall-cmd --list-all
@@ -18,6 +20,14 @@ trusted (active)
   icmp-blocks: 
   rich rules: 
 ```
+
+##### 全てのゾーン
+
+```
+# firewall-cmd --list-all-zones
+```
+
+### 設定変更
 
 ##### trusted ゾーンに変更
 
@@ -55,7 +65,7 @@ $ cat /usr/lib/firewalld/services/http.xml
 # firewall-cmd --permenent --zone=public --add-rich-rule="rule family=ipv4 source address=[SRC ADDRESS] port port=500 protocol=udp accept"
 ```
 
-##### 設定の反映
+### 設定の反映
 
 ```
 # firewall-cmd --reload
