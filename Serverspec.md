@@ -48,7 +48,7 @@ set :disable_sudo, true
 
 ### テストケースごと。
 
-```
+```ruby
 describe command('whoami') do
   let(:disable_sudo) { true }
   its(:stdout) { should match 'username' }
@@ -64,8 +64,9 @@ end
 
 ### 1 台ずつ
 
+```
 $ rake serverspec:instance-1
-
+```
 
 # TODO
 
