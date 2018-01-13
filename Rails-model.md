@@ -22,6 +22,18 @@ class Micropost < ApplicationRecord
 end
 ```
 
+### rails console
+
+```ruby
+$ rails console
+
+# User から 1 件抽出
+> first_user = User.first
+
+# 抽出したユーザの micropost を出力
+> first_user.microposts
+```
+
 # 参考
 
 [Active Record バリデーション](https://railsguides.jp/active_record_validations.html)
