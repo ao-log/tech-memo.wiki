@@ -15,12 +15,6 @@ $ git pull origin master
 $ git push -u origin master
 ```
 
-// ブランチも切り替わる
-$ git checkout -b "modify-README"
-
-// ブランチを作成するだけ
-$ git checkout "modify-README"
-
 
 # branch
 
