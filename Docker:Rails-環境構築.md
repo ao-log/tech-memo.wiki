@@ -151,10 +151,18 @@ Rails.application.routes.draw do
 end
 ```
 
-# Gemfile を更新した場合
+##### Gemfile を更新した場合
 
 ```
 $ docker-compose build
+```
+
+##### rails test
+
+コンテナが停止したまま削除されず残るので、--rm をつける。
+
+```
+$ docker-compose run --rm web rails test
 ```
 
 # 永続化
