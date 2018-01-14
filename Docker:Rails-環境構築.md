@@ -151,6 +151,12 @@ Rails.application.routes.draw do
 end
 ```
 
+# Gemfile を更新した場合
+
+```
+$ docker-compose build
+```
+
 # 永続化
 
 
