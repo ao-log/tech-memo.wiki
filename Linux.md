@@ -4,8 +4,6 @@
 
 [[logrotate]]
 
-[[performance]]
-
 ## Network Services
 
 [[chrony]] / [[bind9]]
