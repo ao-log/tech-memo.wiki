@@ -4,6 +4,8 @@
 
 [[logrotate]]
 
+[[Linux-performance]]
+
 ## Network Services
 
 [[chrony]] / [[bind9]]
