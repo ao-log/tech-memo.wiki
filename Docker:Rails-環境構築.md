@@ -67,9 +67,11 @@ $ docker-compose run web rails new . --force --database=postgresql
 
 このコマンドによって、以下の処理が実行されます。
 
-* Dockerfile に従ってイメージ「web」を作成
-* コンテナ内部で rails new コマンドを実行
-* postgres のイメージを　pull
+* 初回なので、イメージのプル、ビルドが実行される。
+* まずは、依存関係の都合上 postgres イメージの pull から。イメージ名のエイリアスは db。
+* 次に web。Dockerfile に従ってビルド。イメージ名のエイリアスは web。
+* db, web コンテナを起動。
+* web コンテナ内部で rails new コマンドを実行
 
 処理が終わると rails new で作られたファイル群が src ディレクトリの下に出来ています。
 
@@ -155,6 +157,12 @@ end
 
 ```
 $ docker-compose build
+```
+
+##### 終了時
+
+```
+$ docker-compose stop
 ```
 
 ##### rails test
