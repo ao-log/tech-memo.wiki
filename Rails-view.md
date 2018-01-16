@@ -1,5 +1,7 @@
 [[Rails]]
 
+# layout
+
 コントローラに対応するレイアウトファイルがない場合は ```app/views/layouts/application.html.erb``` を使用。
 
 ```html
@@ -26,20 +28,45 @@
 <% provide(:title, "Home") %>
 ```
 
-##### link_to
+# パーシャル
 
 ```
-<li><%= link_to "Home",   '#' %></li>
+<%= render 'layouts/shim' %>
 ```
 
-##### ファイル置き場
+```app/views/layouts/_shim.html.erb``` というファイルを探してその内容を評価し、結果をビューに挿入
+パーシャルはファイル名の先頭に「_」をつける。
+
+# リンク
+
+```
+<%= link_to "About", about_path %>
+```
+
+# config/routes.rb
+
+```
+get  '/help', to: 'static_pages#help'
+```
+
+GETリクエストが /help に送信されたとき、StaticPages コントローラーの help アクションを呼び出す動作となる。
+
+
+# ファイル置き場
 
 |パス|説明|
 |---|---|
-|app/assets/images/|イメージファイル|
 |app/assets/stylesheets/|スタイルシート|
+|app/assets/javascripts|JavaScript|
+|app/assets/images/|イメージファイル|
 
-### Bootstrap
+# asset pipeline とは？
+
+スタイルシートを1つのCSSファイル (application.css) にまとめ、
+JavaScriptファイルを1つのJSファイル (javascripts.js) にまとめる。
+実際にアセットをまとめる処理を行うのはSprocketsというgem。
+
+# Bootstrap
 
 ##### Gemfile
 
