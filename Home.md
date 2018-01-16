@@ -18,6 +18,8 @@ Welcome to the tech-memo wiki!
 
 [[Git]] / [[GitHub]]
 
-# Language
+# Develop
 
 [[Ruby]] / [[Rails]]
+
+[[Bootstrap]]
