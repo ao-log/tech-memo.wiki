@@ -95,6 +95,9 @@ $ source activate [仮想環境名]
 // 仮想環境内で利用できるパッケージの一覧 
 $ pip list
 
+// 仮想環境内でパッケージを追加できる。このパッケージは、他の環境には入らない。 
+$ pip install tensorflow
+
 // 仮想環境から抜ける
 $ source deactivate
 ```
