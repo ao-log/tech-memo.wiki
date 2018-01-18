@@ -1,5 +1,5 @@
-[[Rails-railsコマンド]]
+[[railsコマンド|Rails-railsコマンド]]
 
-[[Rails-model]]
+[[Model|Rails-model]]
 
-[[Rails-view]]
+[[View|Rails-view]]
