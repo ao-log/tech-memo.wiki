@@ -16,7 +16,7 @@ Welcome to the tech-memo wiki!
 
 ## tools
 
-[[Git]] / [[GitHub]]
+[[Git]] / [[GitHub]] / [[Homebrew]]
 
 # Develop
 
