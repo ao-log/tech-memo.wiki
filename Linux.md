@@ -4,7 +4,7 @@
 
 [[logrotate]]
 
-[[Linux-Performance]]
+[[Performance|Linux-Performance]]
 
 ## Network Services
 
