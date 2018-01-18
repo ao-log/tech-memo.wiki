@@ -1,3 +1,3 @@
-[[Docker:dockerコマンド]]
+[[dockerコマンド|Docker-dockerコマンド]]
 
-[[Docker:Rails 環境構築]]
+[[Rails環境構築|Docker-Rails 環境構築]]
