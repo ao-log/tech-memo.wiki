@@ -1,8 +1,8 @@
-[[Prometheus-install]]
+[[install|Prometheus-install]]
 
-[[Prometheus-公式ヘルプの翻訳]]
+[[公式ヘルプの翻訳|Prometheus-公式ヘルプの翻訳]]
 
-[[Prometheus-クエリ]]
+[[クエリ|Prometheus-クエリ]]
 
 # TODO
 
