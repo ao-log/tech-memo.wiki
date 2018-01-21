@@ -105,7 +105,7 @@ DB との連携のため、rails の設定ファイルを編集します。
 default: &default
   adapter: postgresql
   encoding: unicode
-  host: db
+  host: postgres
   username: postgres
   password:
   pool: 5
@@ -122,7 +122,7 @@ test:
 DB を作成しておきます。
 
 ```
-$ docker-compose run web rake db:create
+$ docker-compose exec web rails db:create
 ```
 
 コンテナを起動します。
@@ -158,6 +158,13 @@ end
 ##### Gemfile を更新した場合
 
 ```
+// コンテナ停止
+$ docker-compose stop
+
+// コンテナ削除
+$ docker-compose rm
+
+
 $ docker-compose build
 ```
 
@@ -172,7 +179,7 @@ $ docker-compose stop
 コンテナが停止したまま削除されず残るので、--rm をつける。
 
 ```
-$ docker-compose run --rm web rails test
+$ docker-compose exec web rails test
 ```
 
 # 永続化
@@ -186,3 +193,4 @@ docker-compose を中断した場合、コンテナは停止したまま残る�
 # 参考
 
 [Docker Compose](https://docs.docker.com/compose/overview/)
+[Compose ファイル・リファレンス](https://docs.docker.com/compose/compose-file/#dockerfile)
