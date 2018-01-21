@@ -44,6 +44,13 @@ Docker Compose 環境なので、IP アドレスは下記の通りとなる。
 
 http://192.168.99.100:8888?token=xxxx
 
+## Python の実行
+
+```
+$ docker-compose run --rm anaconda python --version
+Python 3.6.3 :: Anaconda, Inc.
+```
+
 ## パッケージ追加時
 
 ```
