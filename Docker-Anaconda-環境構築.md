@@ -47,8 +47,21 @@ http://192.168.99.100:8888?token=xxxx
 ## Python の実行
 
 ```
-$ docker-compose run --rm anaconda python --version
+$ docker-compose exec anaconda python --version
 Python 3.6.3 :: Anaconda, Inc.
+```
+
+## コンテナのライフサイクル
+
+```
+// コンテナの停止
+$ docker-compose stop anaconda
+
+// コンテナ削除　　（イメージは削除されない)
+$ docker-compose rm anaconda
+
+// コンテナの起動 (Jupyter notebook は再び token アクセスを求められる)
+$ docker-compose up
 ```
 
 ## パッケージ追加時
