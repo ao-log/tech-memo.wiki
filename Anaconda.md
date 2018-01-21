@@ -77,7 +77,7 @@ $ conda list -n py2.7.14
 
 ```
 * が付いているのが今いる環境
-$ conda info -e
+$ conda env list
 ```
 
 ##### 仮想環境の削除
