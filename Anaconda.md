@@ -104,13 +104,20 @@ $ pip install tensorflow
 $ source deactivate
 ```
 
-##### パッケージリストの export
+##### パッケージリストの管理
+
+export
 
 ```
 // base の場合は、仮想環境名に base を指定
 $ conda env export -n [仮想環境名] | tee conda-env.yaml 
 ```
 
+環境作成
+
+```
+$ conda env create --file ./conda-env.yaml 
+```
 
 ## Anaconda Navigator
 
