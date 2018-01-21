@@ -52,19 +52,6 @@ $ docker-compose exec anaconda python --version
 Python 3.6.3 :: Anaconda, Inc.
 ```
 
-## コンテナのライフサイクル
-
-```
-// コンテナの停止
-$ docker-compose stop anaconda
-
-// コンテナ削除　　（イメージは削除されない)
-$ docker-compose rm anaconda
-
-// コンテナの起動 (Jupyter notebook は再び token アクセスを求められる)
-$ docker-compose up
-```
-
 ## パッケージ追加時
 
 ```
@@ -80,6 +67,6 @@ $ vi Dockerfile
 // イメージのリビルド
 $ docker-compose build
 
-// 起動
+// 起動 (Jupyter notebook は再び token アクセスを求められる)
 $ docker-compose up
 ```
