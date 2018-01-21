@@ -96,10 +96,18 @@ $ source activate [仮想環境名]
 $ pip list
 
 // 仮想環境内でパッケージを追加できる。このパッケージは、他の環境には入らない。 
+// ただし、conda でインストールしたものとバッティングするので pip はあまり使わず、conda install で統一した方が良いと思う。
+
 $ pip install tensorflow
 
 // 仮想環境から抜ける
 $ source deactivate
+```
+
+##### パッケージリストの export
+
+```
+$ conda env export | tee conda-env.yaml 
 ```
 
 
