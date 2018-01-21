@@ -107,7 +107,8 @@ $ source deactivate
 ##### パッケージリストの export
 
 ```
-$ conda env export | tee conda-env.yaml 
+// base の場合は、仮想環境名に base を指定
+$ conda env export -n [仮想環境名] | tee conda-env.yaml 
 ```
 
 
