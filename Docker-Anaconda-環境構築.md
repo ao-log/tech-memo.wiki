@@ -35,12 +35,13 @@ $ docker-compose up
 ```
 
 初回起動時は、token でアクセスする必要あり。
+起動時に画面に表示される。見逃した場合は、下記コマンドで確認できる。
 
 ```
-anaconda_1  | [I 03:31:50.118 NotebookApp] The Jupyter Notebook is running at: http://0.0.0.0:8888/?token=xxxx
+$ docker-compose logs
 ```
 
-Docker Compose 環境なので、IP アドレスは下記の通りとなる。
+Docker Compose 環境なので、IP アドレスは下記の通りとなる。もしくは画面上に token を入力。
 
 http://192.168.99.100:8888?token=xxxx
 
@@ -67,5 +68,18 @@ $ docker-compose up
 ## パッケージ追加時
 
 ```
+// コンテナの停止
+$ docker-compose stop anaconda
+
+// コンテナ削除　　（イメージは削除されない)
+$ docker-compose rm anaconda
+
+// Dockerfile を編集
+$ vi Dockerfile
+
+// イメージのリビルド
 $ docker-compose build
+
+// 起動
+$ docker-compose up
 ```
