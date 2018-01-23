@@ -1,7 +1,5 @@
 [[Rails]]
 
-
-
 ### Rails Tutorial より
 
 ```ruby
@@ -25,5 +23,6 @@
   end
 ```
 
+# 参考
 
 [Rails:テスティングガイド](https://railsguides.jp/testing.html)
