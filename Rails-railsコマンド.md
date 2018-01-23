@@ -23,6 +23,8 @@ $ rails generate scaffold User name:string email:string
 ##### controler
 
 ```
+書式: generate controller ControllerName action1 action2
+
 $ rails generate controller StaticPages home help
 ```
 
