@@ -26,6 +26,14 @@ $ rails generate scaffold User name:string email:string
 $ rails generate controller StaticPages home help
 ```
 
+##### integration test
+
+```
+$ rails generate integration_test site_layout
+      invoke  test_unit
+      create    test/integration/site_layout_test.rb
+```
+
 ### db
 
 ```
