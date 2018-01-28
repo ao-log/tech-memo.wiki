@@ -1,5 +1,31 @@
 [[Rails]]
 
+### generate
+
+```
+$ rails generate model User name:string email:string
+```
+
+### スキーマ
+
+rails db:migrate 実行時に、```src/db/schema.rb``` に記録される。
+
+### rails db
+
+```
+# DB 作成
+$ rails db:create
+
+# マイグレート
+$ rails db:migrate
+
+# ロールバック
+$ rails db:rollback
+
+# マイグレート状況の確認
+$ rake db:migrate:status
+```
+
 ### source
 
 ##### validates
@@ -35,22 +61,6 @@ $ rails console
 
 # 抽出したユーザの micropost を出力
 > first_user.microposts
-```
-
-### rails db
-
-```
-# DB 作成
-$ rails db:create
-
-# マイグレート
-$ rails db:migrate
-
-# ロールバック
-$ rails db:rollback
-
-# マイグレート状況の確認
-$ rake db:migrate:status
 ```
 
 # 参考
