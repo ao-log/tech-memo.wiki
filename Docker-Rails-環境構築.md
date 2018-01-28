@@ -129,6 +129,9 @@ $ docker-compose exec web rails db:create
 
 ```
 $ docker-compose up
+
+# バックグラウンドで起動する場合は、-d をつけます。
+$ docker-compose up -d
 ```
 
 この状態で、localhost の 3000 番ポートにアクセスすると、Rails のページを表示できます。私の場合は、Docker Toolox を使用していたので、http://192.168.99.100:3000/ でした。
