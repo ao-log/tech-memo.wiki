@@ -32,3 +32,11 @@ a foo
     "Key = #{key}, Value = #{value}"
   end
 ```
+
+### 論理値
+
+!! を用いることで、論理値に変換することができる。
+
+```
+!!user.authenticate("foobar")
+```
