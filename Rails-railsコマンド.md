@@ -46,6 +46,12 @@ $ rails db:migrate
 
 ```
 $ rails test
+
+# model のみ
+$ rails test:models
+
+# integration test
+$ rails test:integration
 ```
 
 ### console
