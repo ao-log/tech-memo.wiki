@@ -52,6 +52,9 @@ $ rails test
 
 ```
 $ rails console
+
+# サンドボックスモード
+$ rails console --sandbox
 ```
 
 # 参考
