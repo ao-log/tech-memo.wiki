@@ -5,3 +5,5 @@
 [[View|Rails-view]]
 
 [[Test|Rails-test]]
+
+[[route|Rails-route]]
