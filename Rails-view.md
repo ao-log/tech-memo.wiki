@@ -66,6 +66,12 @@ GETリクエストが /help に送信されたとき、StaticPages コントロ�
 JavaScriptファイルを1つのJSファイル (javascripts.js) にまとめる。
 実際にアセットをまとめる処理を行うのはSprocketsというgem。
 
+# デバッグ
+
+```
+<%= debug(params) if Rails.env.development? %>
+```
+
 # Bootstrap
 
 ##### Gemfile
