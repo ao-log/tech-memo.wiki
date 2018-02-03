@@ -46,16 +46,16 @@ end
 ##### migrate 関連のオペレーション
 
 ```
-# DB 作成
+// DB 作成
 $ rails db:create
 
-# マイグレート
+// マイグレート
 $ rails db:migrate
 
-# ロールバック
+// ロールバック
 $ rails db:rollback
 
-# マイグレート状況の確認
+// マイグレート状況の確認
 $ rake db:migrate:status
 ```
 
@@ -74,7 +74,7 @@ TODO:
 ##### validates
 
 ```ruby
-# メールアドレスのバリデーション。Rails Tutorial より。
+// メールアドレスのバリデーション。Rails Tutorial より。
   before_save { self.email = email.downcase }
   VALID_EMAIL_REGEX = /\A[\w+\-.]+@[a-z\d\-.]+\.[a-z]+\z/i
   validates :email, presence: true, length: { maximum: 255 },
@@ -114,23 +114,46 @@ $ rails console --sandbox
 
 ```ruby
 > user = User.new(name: "hoge", email: "hoge@example.com")
+
+// save も含めて実行する場合
+> user = User.create(name: "hoge", email: "hoge@example.com")
 ```
 
-User.new の戻り値がユーザオブジェクトとなっている。
-
 ```ruby
-# 妥当性確認
+// 妥当性確認
 > user.valid?
 => true
-# false だった場合のエラー内容
+
+// false だった場合のエラー内容
 > user.errors.full_messages
 => ["Name can't be blank"]
+```
 
-# 中身の確認
+```ruby
+// save
+> user.save
+```
+
+```
+// 中身の確認
 > user.name
 => "hoge"
 > user.email 
 => "hoge@example.com"
+
+> puts user.attributes.to_yaml
+---
+id: 
+name: hoge
+email: hoge@example.com
+created_at: 
+updated_at: 
+password_digest: 
+=> nil
+
+// user.attributes.to_yaml と同様
+> y user.attributes
+
 ```
 
 ##### レコード更新
@@ -142,24 +165,18 @@ $ user.update_attribute(:name, "fuga")
 ##### 検索
 
 ```ruby
-# User から 1 件抽出
+// User から 1 件抽出
 > User.first
 
-# 全件抽出
+// 全件抽出
 > User.all
 
-# レコード件数
+// レコード件数
 > User.all.length
 
-# 検索
+// 検索
 > User.find_by(email: "hoge@example.com")
 > User.find_by_email("hoge@example.com")
-```
-
-##### DB に保存
-
-```ruby
-> user.save
 ```
 
 # 参考
