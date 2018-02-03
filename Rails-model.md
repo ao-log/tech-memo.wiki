@@ -74,7 +74,7 @@ TODO:
 ##### validates
 
 ```ruby
-// メールアドレスのバリデーション。Rails Tutorial より。
+# メールアドレスのバリデーション。Rails Tutorial より。
   before_save { self.email = email.downcase }
   VALID_EMAIL_REGEX = /\A[\w+\-.]+@[a-z\d\-.]+\.[a-z]+\z/i
   validates :email, presence: true, length: { maximum: 255 },
@@ -115,27 +115,27 @@ $ rails console --sandbox
 ```ruby
 > user = User.new(name: "hoge", email: "hoge@example.com")
 
-// save も含めて実行する場合
+# save も含めて実行する場合
 > user = User.create(name: "hoge", email: "hoge@example.com")
 ```
 
 ```ruby
-// 妥当性確認
+# 妥当性確認
 > user.valid?
 => true
 
-// false だった場合のエラー内容
+# false だった場合のエラー内容
 > user.errors.full_messages
 => ["Name can't be blank"]
 ```
 
 ```ruby
-// save
+# save
 > user.save
 ```
 
-```
-// 中身の確認
+```ruby
+# 中身の確認
 > user.name
 => "hoge"
 > user.email 
@@ -151,7 +151,7 @@ updated_at:
 password_digest: 
 => nil
 
-// user.attributes.to_yaml と同様
+# user.attributes.to_yaml と同様
 > y user.attributes
 
 ```
@@ -165,16 +165,16 @@ $ user.update_attribute(:name, "fuga")
 ##### 検索
 
 ```ruby
-// User から 1 件抽出
+# User から 1 件抽出
 > User.first
 
-// 全件抽出
+# 全件抽出
 > User.all
 
-// レコード件数
+# レコード件数
 > User.all.length
 
-// 検索
+# 検索
 > User.find_by(email: "hoge@example.com")
 > User.find_by_email("hoge@example.com")
 ```
