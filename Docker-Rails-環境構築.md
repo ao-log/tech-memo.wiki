@@ -64,7 +64,7 @@ services:
 次のコマンドを実行します。
 
 ```shell
-$ docker-compose run web rails new . --force --database=postgresql
+$ docker-compose build
 ```
 
 このコマンドによって、以下の処理が実行されます。
@@ -74,6 +74,10 @@ $ docker-compose run web rails new . --force --database=postgresql
 * 次に web。Dockerfile に従ってビルド。イメージ名のエイリアスは web。
 * db, web コンテナを起動。
 * web コンテナ内部で rails new コマンドを実行
+
+```
+$ docker-compose run --rm web rails new . --force --database=postgresql
+```
 
 処理が終わると rails new で作られたファイル群が src ディレクトリの下に出来ています。
 
