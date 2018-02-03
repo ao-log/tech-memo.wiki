@@ -1,0 +1,5 @@
+##### Restful
+
+```ruby
+  resources :users
+```
