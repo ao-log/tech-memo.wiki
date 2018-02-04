@@ -55,6 +55,9 @@ $ rails db:migrate
 // ロールバック
 $ rails db:rollback
 
+// reset
+$ rails db:migrate:reset
+
 // マイグレート状況の確認
 $ rake db:migrate:status
 ```
