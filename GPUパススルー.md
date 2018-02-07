@@ -1,6 +1,18 @@
 [RHEL:17.7. GPU デバイスの割り当て](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/virtualization_deployment_and_administration_guide/sect-device-gpu)
 にほぼ全て書かれているが、自分用に簡易メモを残しておく。
 
+### 確認した環境
+
+ホストOS: RHEL 7.2
+ゲストOS: Windows Server 2016
+
+### 大雑把な流れ
+
+1. ホストOS側で IOMMU サポートを有効化
+2. ホストOSから GPU をデタッチ
+3. 仮想ゲストに GPU をアタッチ
+4. 仮想ゲスト上で GPU ドライバをインストール
+
 ### カーネルの IOMMU サポートを有効にする
 
 ・/etc/sysconfig/grub
