@@ -10,6 +10,8 @@ Welcome to the tech-memo wiki!
 
 [[Serverspec]] / [[Prometheus]]
 
+[[GPUパススルー]]
+
 ## OS
 
 [[Linux]]
