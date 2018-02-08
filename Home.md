@@ -22,8 +22,8 @@ Welcome to the tech-memo wiki!
 
 # Develop
 
-[[Ruby]] / [[Rails]]
+[[Python]] / [[Anaconda]]
 
-[[Anaconda]]
+[[Ruby]] / [[Rails]]
 
 [[Bootstrap]]
