@@ -1,4 +1,6 @@
+# インタプリタの設定
 
+[Pycharm] → [Preferences] → [Project] → [Interpreter]
 
 # 参考
 
