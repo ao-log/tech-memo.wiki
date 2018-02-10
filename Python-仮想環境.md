@@ -1,26 +1,7 @@
+# Python3.6 の venv を使用する方法
 
-
-
-
-a
-
-a
-# virtualenv の導入
-
-### 下記方法の利点
-
-* pyenv が不要
-* 大元の Python 環境を汚さず、早速 virtualenv に切り出していること。
-
-```
-$ brew install python3
-
-$ pip3 install virtualenv
-
-$ virtualenv --python=/usr/local/bin/python3 --no-site-packages vpy3.6.4
-```
-
-# Python3 の venv を使用する方法
+venv はバージョン 3.3 で追加された機能。3.3, 3.4 では pyvenv が推奨だったが 3.6 では非推奨となっている。3.5 からは venv が推奨。
+こんな感じでバージョンによって事情が違うので、正確な情報を得る場合には、[公式ドキュメント](https://docs.python.org/ja/3.6/library/venv.html#module-venv) を見た方が良いです。
 
 ### 出来ること
 
@@ -31,22 +12,62 @@ $ virtualenv --python=/usr/local/bin/python3 --no-site-packages vpy3.6.4
 * Python 自体のバージョン切り替え
 
 ```
-# 環境名(ここでは、python3.6.4 とした)
-$ python3 -m venv python3.6.4
+// 環境名
+$ python3 -m venv [仮想環境名]
 
-# 環境の有効化
-$ source python3.6.4/bin/activate
-(python3.6.4) $ python --version
+// 環境の有効化
+$ source [仮想環境名]/bin/activate
+([仮想環境名]) $ python --version
 Python 3.6.4
 
 // 環境の無効化
-(python3.6.4) $ deactivate
+([仮想環境名]) $ deactivate
 ```
+
+# virtualenv を使用する方法
+
+### 出来ること
+
+* Python のバージョンを指定できる（既にインストールされているもののみ）
+* 仮想環境ごとに pip パッケージの管理を切り出せる
+
+```
+// virtualenv をインストールする。
+$ pip3 install virtualenv
+
+// Python バージョンを指定して仮想環境を作る場合は --python で指定する。 最後の python2.7.14 は仮想環境名。任意の名前で良い。
+$ virtualenv --python=/usr/local/bin/python2.7 python2.7.14
+```
+
+
+# Anaconda を利用する方法
+
+インストール方法は [公式ドキュメント](https://docs.anaconda.com/anaconda/)参照のこと。
+インストーラをダウンロードし、インストーラの指示に従うだけで入るはず。
+
+### メリット
+
+* データサイエンス系のパッケージや JupyterLab など便利なツール群が初めから入っている。
+* conda コマンドで仮想環境を柔軟に作成できる。Python バージョンの指定も可能。
+
+### デメリット
+
+* Python だけでなく、Anaconda が内蔵している多数のコマンドへのパスが通ってしまう。
+
+
+# macOS 上の Python 管理
+
+### Python3 インストール
+
+```
+$ brew install python3
+```
+
 
 # 参考
 
-[Python標準ライブラリ - venv](https://docs.python.org/ja/3.6/library/venv.html#module-venv)
+[Python標準ライブラリ: venv](https://docs.python.org/ja/3.6/library/venv.html#module-venv)
 
-[Pythonチュートリアル - 12. 仮想環境とパッケージ](https://docs.python.org/ja/3.6/tutorial/venv.html)
+[Pythonチュートリアル: 12. 仮想環境とパッケージ](https://docs.python.org/ja/3.6/tutorial/venv.html)
 
-[Qiita:MacにPython3をインストールし環境構築【決定版】](https://qiita.com/7110/items/1aa5968022373e99ae28)
+[Anaconda: Installation](https://docs.anaconda.com/anaconda/install/)
