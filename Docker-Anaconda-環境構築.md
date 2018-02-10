@@ -45,6 +45,16 @@ Docker Compose 環境なので、IP アドレスは下記の通りとなる。�
 
 http://192.168.99.100:8888?token=xxxx
 
+## パッケージ管理
+
+```
+# export
+$ docker-compose exec anaconda conda env export -n root > workspace/env.yaml
+
+# yaml の内容に更新
+$ docker-compose exec anaconda conda env update --file /workspace/env.yaml
+```
+
 ## Python の実行
 
 ```
