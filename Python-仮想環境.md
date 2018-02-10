@@ -1,3 +1,7 @@
+基本原則として、システムにデフォルトでインストールされている Python にはパッケージ追加などの変更作業はしないようにする。仮想環境などに切り出してそちらに追加するようにする。理由は、システムが使用している Python に悪影響を与えることを避けるため。
+
+
+
 # Python3.6 の venv を使用する方法
 
 venv はバージョン 3.3 で追加された機能。3.3, 3.4 では pyvenv が推奨だったが 3.6 では非推奨となっている。3.5 からは venv が推奨。
@@ -75,3 +79,8 @@ $ brew install python3
 [Pythonチュートリアル: 12. 仮想環境とパッケージ](https://docs.python.org/ja/3.6/tutorial/venv.html)
 
 [Anaconda: Installation](https://docs.anaconda.com/anaconda/install/)
+
+[Pythonの環境構築を自分なりに整理してみる](https://medium.com/@chezou/python%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%82%92%E8%87%AA%E5%88%86%E3%81%AA%E3%82%8A%E3%81%AB%E6%95%B4%E7%90%86%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B-dc8d8f2fe989)
+
+[pyenvが必要かどうかフローチャート](https://qiita.com/shibukawa/items/0daab479a2fd2cb8a0e7)
+
