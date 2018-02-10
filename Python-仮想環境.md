@@ -1,21 +1,64 @@
-基本原則として、システムにデフォルトでインストールされている Python にはパッケージ追加などの変更作業はしないようにする。仮想環境などに切り出してそちらに追加するようにする。理由は、システムが使用している Python に悪影響を与えることを避けるため。
+Python の環境構築方法は venv, virtualenv, Anaconda などいろいろあると思いますが、どのように使い分けるか。Python 3.6 時代(2018年2月時点)における私なりの考えをまとめてみました。macOS 環境を想定しています。
+
+# 使い分ける指針
+
+### 基本原則
+
+##### バージョン
+
+原則、Python 3 を使うようにします。
+Python 2 はサポートされるのが 2020 年まで。Python3 だとどうしても対応できない時だけ使い、極力使わないようにします。
+
+##### システムにデフォルトでインストールされている Python
+
+パッケージ追加などの変更作業はしないようにし、極力汚さないようにします。理由は、システムが使用している Python に悪影響を与えることを避けるためです。仮想環境を作成し、仮想環境内でパッケージの管理を行います。
+
+### 各環境構築方法の使い分け
+
+前提として、OS の Python をインストール状況は次の通りとします。
+
+* Python 2.7.x がプレインストールされているものとします。
+* OS のパッケージマネージャで Python 3.6.x を入れておきます。
+
+```shell-session
+// macOS の場合。新規インストール
+$ brew install python3
+// 最新版にアップグレード
+$ brew upgrade python3
+```
+
+venv, virtualenv, Anaconda の使い分けは次の通りにしています。
+
+* Python 3.6.x を使う場合は、Python 3.6.x の venv を使って仮想環境を作成します。
+* Python 2.7.x を使う場合は、virtualenv を使って仮想環境を作成します。
+* Anaconda は Docker 化します。Python 2.7.x, 3.6.x 以外を使いたい場合は、それ用の Anaconda コンテナイメージを作成します。
+
+では、どうして上記の使い分けにしているのか？
+各環境構築方法の特徴を見ながら説明していきます。
+
+### Python3.6 の venv
+
+環境構築方法の中でこれを優先して使うのは、Python の世界での標準的な方法になるべく従うため。[Pythonチュートリアル](https://docs.python.org/ja/3.6/tutorial/venv.html)でも venvが紹介されています。以下、venv の位置づけを示すために公式マニュアルから引用します。
+
+[Python標準ライブラリ](https://docs.python.org/ja/3.6/library/venv.html#module-venv)
+> Python 3.3 と 3.4 では、仮想環境の作成に推奨していたツールは pyvenv でしたが、Python 3.6では非推奨です。
+> バージョン 3.5 で変更: 仮想環境の作成には、 venv の使用をお勧めします。
 
 
+[What’s New In Python 3.3](https://docs.python.jp/3.3/whatsnew/3.3.html)
+> PEP 405: Virtual Environments
+> 仮想環境(Virtual environment)は隔離されたPython環境を作成する手助けをします。...(略)... このコンセプトと実装は、人気のサードパーティパッケージである virtualenv を元にしていますが、インタプリタコアとの統合による恩恵を受けています。この PEP はプログラムからのアクセス用の venv モジュールと、コマンドラインからのアクセスと管理向けの pyvenv スクリプトを追加します。
 
-# Python3.6 の venv を使用する方法
 
-venv はバージョン 3.3 で追加された機能。3.3, 3.4 では pyvenv が推奨だったが 3.6 では非推奨となっている。3.5 からは venv が推奨。
-こんな感じでバージョンによって事情が違うので、正確な情報を得る場合には、[公式ドキュメント](https://docs.python.org/ja/3.6/library/venv.html#module-venv) を見た方が良いです。
-
-### 出来ること
+##### 出来ること
 
 * 仮想環境ごとに pip パッケージの管理を切り出せる
 
-### 出来ないこと
+##### 出来ないこと
 
 * Python 自体のバージョン切り替え
 
-### 使い方
+##### 使い方
 
 ```
 // 環境名
@@ -30,46 +73,53 @@ Python 3.6.4
 ([仮想環境名]) $ deactivate
 ```
 
-# virtualenv を使用する方法
+### virtualenv
 
-### 出来ること
+venv だと、Python 2.7.x を使えないので、その対応のために virtualenv を使います。
+
+##### virtualenv が出来ること
 
 * Python のバージョンを指定できる（既にインストールされているもののみ）
 * 仮想環境ごとに pip パッケージの管理を切り出せる
 
-### 使い方
+##### 使い方
 
-```
+```shell-session
 // virtualenv をインストールする。
+// OS の pip3 でインストールするのは virtualenv だけにする。
 $ pip3 install virtualenv
 
-// Python バージョンを指定して仮想環境を作る場合は --python で指定する。 最後の python2.7.14 は仮想環境名。任意の名前で良い。
+// Python バージョンを指定して仮想環境を作る場合は --python で指定する。 
+// 最後の python2.7.14 は仮想環境名。任意の名前で良い。
 $ virtualenv --python=/usr/local/bin/python2.7 python2.7.14
 ```
 
+### Anaconda
 
-# Anaconda を利用する方法
+便利なソフトなのですが、独自のディストリニューションなのと、一部システムコマンドのパスを覆い隠すデメリットがあるので、Docker で対応しています。
 
-インストール方法は [公式ドキュメント](https://docs.anaconda.com/anaconda/)参照のこと。
-インストーラをダウンロードし、インストーラの指示に従うだけで入るはず。
 
-### メリット
+##### メリット
 
 * データサイエンス系のパッケージや JupyterLab など便利なツール群が初めから入っている。
 * conda コマンドで仮想環境を柔軟に作成できる。Python バージョンの指定も可能。
 
-### デメリット
+##### デメリット
 
 * Python だけでなく、Anaconda が内蔵している多数のコマンドへのパスが通ってしまう。
 
+##### インストール方法
 
-# macOS 上の Python 管理
+Docker 環境で使う場合は、「[Anaconda の JupyterLab を Docker で使う](https://qiita.com/ao_log/items/350a3845d49f4b1d7198)」で記事にしてみました。
+Docker を使わない場合は、[公式ドキュメント](https://docs.anaconda.com/anaconda/)をご参照ください。インストーラをダウンロードし、インストーラの指示に従うだけで入るはずです。
 
-### Python3 インストール
 
-```
-$ brew install python3
-```
+# 私見
+
+もっといい使い分け方もあるかもしれません。そして、それは時代とともに変わっていくものだとも思います。ただ、基本的な考え方として、次の 2 点を守るのが肝要だと考えています。（勉強不足で標準の方法に従えていないこともよくあるのですが・・・）
+
+* なるべく標準の方法に従う
+* OS を汚すのは必要最小限にする
 
 
 # 参考
@@ -77,6 +127,8 @@ $ brew install python3
 [Python標準ライブラリ: venv](https://docs.python.org/ja/3.6/library/venv.html#module-venv)
 
 [Pythonチュートリアル: 12. 仮想環境とパッケージ](https://docs.python.org/ja/3.6/tutorial/venv.html)
+
+[PEP 405 -- Python Virtual Environments](https://www.python.org/dev/peps/pep-0405/)
 
 [Anaconda: Installation](https://docs.anaconda.com/anaconda/install/)
 
