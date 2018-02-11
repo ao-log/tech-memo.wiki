@@ -59,13 +59,13 @@ pasture 62.5
 
 # 参考
 
-[Cloud Vision API Client Libraries](https://cloud.google.com/vision/docs/reference/libraries?hl=ja#client-libraries-install-python)
+[GitHub: Vision - API Reference](https://googlecloudplatform.github.io/google-cloud-python/latest/vision/)
 
-[GitHub:Vision - API Reference](https://googlecloudplatform.github.io/google-cloud-python/latest/vision/)
+[Google Cloud Vision API: Cloud Vision API Client Libraries](https://cloud.google.com/vision/docs/reference/libraries?hl=ja#client-libraries-install-python)
 
-[Google Cloud Vision API - Rest Reference](https://cloud.google.com/vision/docs/reference/rest/)
+[Google Cloud Vision API: 顔検出のチュートリアル](https://cloud.google.com/vision/docs/face-tutorial?hl=ja)
+
+[Google Cloud Vision API: Rest Reference](https://cloud.google.com/vision/docs/reference/rest/)
 
 [PyPI:google-cloud-vision](https://pypi.org/project/google-cloud-vision/)
-
-
 
