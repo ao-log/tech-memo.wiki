@@ -56,3 +56,16 @@ english cocker spaniel 62.7
 spaniel 62.7
 pasture 62.5
 ```
+
+# 参考
+
+[Cloud Vision API Client Libraries](https://cloud.google.com/vision/docs/reference/libraries?hl=ja#client-libraries-install-python)
+
+[GitHub:Vision - API Reference](https://googlecloudplatform.github.io/google-cloud-python/latest/vision/)
+
+[Google Cloud Vision API - Rest Reference](https://cloud.google.com/vision/docs/reference/rest/)
+
+[PyPI:google-cloud-vision](https://pypi.org/project/google-cloud-vision/)
+
+
+
