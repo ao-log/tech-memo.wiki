@@ -3,3 +3,5 @@
 [[Pycharm|Python-Pycharm]]
 
 [[list|Python-list]]
+
+[[Class|Python-Class]]
