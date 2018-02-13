@@ -1,5 +1,27 @@
 
 
+### classmethod, staticmethod
+
+##### インスタンスメソッド
+
+インスタンス化して初めて使えるメソッド
+
+##### クラスメソッド
+
+インスタンス化せずに使えるメソッド
+
+```python
+class Cat:
+    @classmethod
+    def meow(cls):
+        print('nyaan')
+```
+
+```python
+>>> Cat.meow()
+nyaan
+```
+
 # 参考
 
 [Python言語リファレンス:データモデル](https://docs.python.jp/3/reference/datamodel.html#special-method-names)
