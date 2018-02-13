@@ -167,3 +167,10 @@ email hoge@example.com
 
 ```
 
+# TODO
+
+defaultdict
+OrderedDict
+bisect
+namedtuple
+
