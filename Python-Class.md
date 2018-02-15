@@ -1,4 +1,45 @@
+### クラスの使い方
 
+以下のクラスを題材に基本的な使い方をおさえていく。
+
+```python
+class MySimpleExampleClass:
+    """A simple example class"""
+    value = "sample value"
+
+    def function(self):
+        return 'hello world'
+```
+
+```python
+# インスタンス化
+>>> x = MySimpleExampleClass()
+
+# 値の確認。属性用にセッター、ゲッターを使わず、パブリックな属性とした方が属性を直感的に扱える。
+>>> print(x.value)
+sample value
+
+# 例えば、値の更新はセッターを介さずにこうするだけで良い。
+>>> x.value = "update"
+>>> print(x.value)
+update
+
+# 要素を追加することもできる。
+>>> x.add_value = "add"
+print(x.add_value)
+
+# 要素の一覧は __dict__ に格納されている
+>>> print(x.__dict__)
+{'value': 'update', 'add_value': 'add'}
+
+# 関数の呼び出し
+>>> print(x.function())
+hello world
+
+# docstring は __doc__ に格納されている。
+>>> print(x.__doc__)
+A simple example class
+```
 
 ### classmethod, staticmethod
 
