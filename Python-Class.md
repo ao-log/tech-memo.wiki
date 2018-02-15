@@ -1,9 +1,11 @@
 ### クラスの使い方
 
-以下のクラスを題材に基本的な使い方をおさえていく。
+以下のクラスを題材に基本的な使い方をおさえていく。[Pythonチュートリアル](https://docs.python.jp/3/tutorial/classes.html#class-objects)の例を参考にしつつ。
+
+なお、**属性**という言葉は、ドットに続く名前全てに対して使う。
 
 ```python
-class MySimpleExampleClass:
+class MyClass:
     """A simple example class"""
     value = "sample value"
 
@@ -12,28 +14,32 @@ class MySimpleExampleClass:
 ```
 
 ```python
-# インスタンス化
->>> x = MySimpleExampleClass()
+# インスタンス化。
+>>> x = MyClass()
 
-# 値の確認。属性用にセッター、ゲッターを使わず、パブリックな属性とした方が属性を直感的に扱える。
+# 属性の値を確認。属性用にセッター、ゲッターを使わず、パブリックな属性とした方が属性を直感的に扱える。
 >>> print(x.value)
 sample value
 
-# 例えば、値の更新はセッターを介さずにこうするだけで良い。
+# 例えば、属性の更新はセッターを介さずにこうするだけで良い。
 >>> x.value = "update"
 >>> print(x.value)
 update
 
-# 要素を追加することもできる。
+# 属性を追加することもできる。
 >>> x.add_value = "add"
 print(x.add_value)
 
-# 要素の一覧は __dict__ に格納されている
+# 属性の情報は __dict__ に保存されている。
 >>> print(x.__dict__)
 {'value': 'update', 'add_value': 'add'}
 
-# 関数の呼び出し
+# 関数の呼び出し。
 >>> print(x.function())
+hello world
+
+# この呼び出し方も等価。
+>>>print(MyClass.function(x))
 hello world
 
 # docstring は __doc__ に格納されている。
