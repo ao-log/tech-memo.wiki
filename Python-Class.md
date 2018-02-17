@@ -7,8 +7,10 @@
 ```python
 class MyClass:
     """A simple example class"""
-    value = "sample value"
-
+    
+    def __init__(self):
+        self.my_string = "sample value"
+    
     def function(self):
         return 'hello world'
 ```
@@ -16,24 +18,28 @@ class MyClass:
 ```python
 # インスタンス化。
 >>> x = MyClass()
+```
 
+##### 属性
+
+```python
 # 属性の値を確認。属性用にセッター、ゲッターを使わず、パブリックな属性とした方が属性を直感的に扱える。
->>> print(x.value)
+>>> print(x.my_string)
 sample value
 
 # 例えば、属性の更新はセッターを介さずにこうするだけで良い。
->>> x.value = "update"
->>> print(x.value)
-update
+>>> x.my_string = "updated"
+>>> print(x.my_string)
+updated
 
 # 属性を追加することもできる。
->>> x.add_value = "add"
-print(x.add_value)
+>>> x.added_string = "added"
+>>> print(x.added_string)
+```
 
-# 属性の情報は __dict__ に保存されている。
->>> print(x.__dict__)
-{'value': 'update', 'add_value': 'add'}
+##### 関数
 
+```python
 # 関数の呼び出し。
 >>> print(x.function())
 hello world
@@ -41,10 +47,60 @@ hello world
 # この呼び出し方も等価。
 >>>print(MyClass.function(x))
 hello world
+```
+
+##### その他
+
+```python
+# 属性の情報は __dict__ に保存されている。
+>>> print(x.__dict__)
+{'my_string': 'updated', 'added_string': 'added'}
 
 # docstring は __doc__ に格納されている。
 >>> print(x.__doc__)
 A simple example class
+```
+
+### クラス変数、インスタンス変数
+
+```python
+class MyList:
+    # クラス変数
+    class_list = []       
+    
+    def __init__(self):        
+        # インスタンス変数
+        self.instance_list = []
+        
+    def append_class_list(self, x):
+        self.class_list.append(x)
+
+    def append_instance_list(self, x):
+        self.instance_list.append(x)        
+```
+
+```python
+>>> x = MyList()
+>>> x.append_class_list("apple")
+>>> x.append_instance_list("apple")
+
+>>> y = MyList()
+>>> y.append_class_list("lemon")
+>>> y.append_instance_list("lemon")
+
+# クラス変数はインスタンスに共有されている。
+>>> print(x.class_list)
+['apple', 'lemon']
+
+>>> print(y.class_list)
+['apple', 'lemon']
+
+# インスタンス変数はインスタンスごとに格納されている。
+>>> print(x.instance_list)
+['apple']
+
+>>> print(y.instance_list)
+['lemon']
 ```
 
 ### property
@@ -68,13 +124,12 @@ class PositiveValue:
 ```python
 # インスタンス作成。ただし、-1 なので ValueError を送出
 >>> a = PositiveValue(-1)
-ValueError                                Traceback (most recent call last)
 
 # インスタンス作成。
-a = PositiveValue(10)
+>>> a = PositiveValue(10)
 
 # 負の数値を代入すると、ValueError を送出。
-a.value = -10
+>>> a.value = -10
 ```
 
 ### classmethod, staticmethod
