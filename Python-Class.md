@@ -47,6 +47,36 @@ hello world
 A simple example class
 ```
 
+### property
+
+```python
+class PositiveValue:
+    def __init__(self, value):
+        self.value = value
+        
+    @property
+    def value(self):
+        return self._value
+    
+    @value.setter
+    def value(self, value):
+        if value <= 0:
+            raise ValueError
+        self._value = value
+```
+
+```python
+# インスタンス作成。ただし、-1 なので ValueError を送出
+>>> a = PositiveValue(-1)
+ValueError                                Traceback (most recent call last)
+
+# インスタンス作成。
+a = PositiveValue(10)
+
+# 負の数値を代入すると、ValueError を送出。
+a.value = -10
+```
+
 ### classmethod, staticmethod
 
 ##### インスタンスメソッド
