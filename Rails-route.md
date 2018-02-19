@@ -1,4 +1,15 @@
-##### Restful
+[[Rails]]
+
+### ルーティング
+
+```
+get  '/help', to: 'static_pages#help'
+```
+
+GETリクエストが /help に送信されたとき、StaticPages コントローラーの help アクションを呼び出す動作となる。
+
+
+### Restful
 
 ```ruby
   resources :users
@@ -15,3 +26,6 @@
 | GET | /users/1/edit | edit | edit_user_path(user) | id=1のユーザーを編集するページ |
 | PATCH | /users/1 | update | user_path(user) | ユーザーを更新するアクション |
 | DELETE | /users/1 | destroy | user_path(user) | ユーザーを削除するアクション |
+
+
+
