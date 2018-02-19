@@ -126,15 +126,18 @@ $ rails console --sandbox
 # 妥当性確認
 > user.valid?
 => true
-
-# false だった場合のエラー内容
-> user.errors.full_messages
-=> ["Name can't be blank"]
 ```
 
 ```ruby
 # save
 > user.save
+
+# save 失敗した場合。user.save 実行前は空。実行後は以下の内容になる。
+> user.errors.full_messages
+=> ["Name can't be blank"]
+
+> user.errors.any?         
+=> true
 ```
 
 ```ruby
