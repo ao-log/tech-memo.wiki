@@ -63,6 +63,15 @@
     <% end %>
 ```
 
+### pluralize
+
+```
+>> helper.pluralize(1, "error")
+=> "1 error"
+>> helper.pluralize(5, "error")
+=> "5 errors"
+```
+
 # ファイル置き場
 
 |パス|説明|
