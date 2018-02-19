@@ -43,14 +43,25 @@
 <%= link_to "About", about_path %>
 ```
 
-# config/routes.rb
+# フォーム
 
+```html
+    <%= form_for(@user) do |f| %>
+      <%= f.label :name %>
+      <%= f.text_field :name %>
+
+      <%= f.label :email %>
+      <%= f.email_field :email %>
+
+      <%= f.label :password %>
+      <%= f.password_field :password %>
+
+      <%= f.label :password_confirmation, "Confirmation" %>
+      <%= f.password_field :password_confirmation %>
+
+      <%= f.submit "Create my account", class: "btn btn-primary" %>
+    <% end %>
 ```
-get  '/help', to: 'static_pages#help'
-```
-
-GETリクエストが /help に送信されたとき、StaticPages コントローラーの help アクションを呼び出す動作となる。
-
 
 # ファイル置き場
 
