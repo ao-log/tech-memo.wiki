@@ -40,3 +40,26 @@ a foo
 ```
 !!user.authenticate("foobar")
 ```
+
+### メモ化
+
+```ruby
+User.find_by(id: session[:user_id])
+```
+
+インスタンス変数に格納するようにする。
+
+```ruby
+if @current_user.nil?
+  @current_user = User.find_by(id: session[:user_id])
+else
+  @current_user
+end
+```
+
+上記コードは以下のようにも書ける。Ruby でよく使うイディオムらしい。
+利用シーンとしては、nil なら代入し、そうでないなら何もしない場合。
+
+```
+@current_user ||= User.find_by(id: session[:user_id])
+```
