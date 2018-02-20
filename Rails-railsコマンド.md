@@ -63,6 +63,12 @@ $ rails console
 $ rails console --sandbox
 ```
 
+### ルーティング
+
+```
+rails routes
+```
+
 # 参考
 
 [Railsのコマンドラインツール](https://railsguides.jp/command_line.html)
