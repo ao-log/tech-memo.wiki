@@ -67,6 +67,15 @@ $ git diff HEAD HEAD^
 $ git diff [COMMIT1] [COMMIT2]
 ```
 
+# .gitignore
+
+指定したファイルが無視されない場合、既にインデックスに登録、コミットされている。
+その場合は、次のコマンドで　　Git のワーキングツリーから除外する。
+
+```
+$ git rm --cached -r [PATH]
+```
+
 ##### 参考
 
 [git diff を徹底攻略！よく使う便利オプションまとめ、完全版。](http://www-creators.com/archives/755)
