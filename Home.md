@@ -42,5 +42,5 @@ Welcome to the tech-memo wiki!
 
 [[GPUパススルー]]
 
-[[elementary OS]]
+[[elementary OS]] / [[apt]]
 
