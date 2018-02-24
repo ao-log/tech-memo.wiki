@@ -39,12 +39,3 @@ $ sudo apt-get install google-chrome-stable
 $ sudo apt-get install docker-compose
 $ sudo usermod -aG docker [ユーザ名]
 ```
-
-### Vagrant
-
-Virtualbox だと VM 作成時に PC がフリーズする事象が発生。
-そのため、KVM で構築する。(Virtualbox のバージョンを上げることでも解決できるらしいが)
-
-```
-$ sudo apt-get install vagrant
-```
