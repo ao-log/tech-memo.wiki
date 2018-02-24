@@ -2,28 +2,45 @@ Welcome to the tech-memo wiki!
 
 ## Cloud Computing
 
-[[Google Cloud Platform]]
+###### Google Cloud Platform
 
-## Infrastructure
+[[Google Cloud SDK]] / [[Cloud Vision API|Google Cloud Vision API]]
 
-[[Docker]]
+## Develop
 
-[[Serverspec]] / [[Prometheus]]
+###### Infrastructure
 
-[[GPUパススルー]]
+[[Docker]] / [[Serverspec]] / [[Prometheus]]
 
-## OS
-
-[[Linux]]
-
-## tools
+###### Tools
 
 [[Git]] / [[GitHub]] / [[Homebrew]] / [[Vim]]
 
-# Develop
+###### Language, Framework
 
 [[Python]] / [[Anaconda]]
 
 [[Ruby]] / [[Rails]]
 
 [[Bootstrap]]
+
+## Linux
+
+###### Admin
+
+[[systemd]] / [[NetworkManager]] / [[firewalld]] / [[logrotate]] / [[Performance|Linux-Performance]]
+
+###### Network Services
+
+[[chrony]] / [[bind9]]
+
+###### Commands
+
+[[dstat]] / [[sar]]
+
+###### Others
+
+[[GPUパススルー]]
+
+[[elementary OS]]
+
