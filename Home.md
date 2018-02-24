@@ -10,7 +10,7 @@ Welcome to the tech-memo wiki!
 
 ###### Infrastructure
 
-[[Docker]] / [[Serverspec]] / [[Prometheus]]
+[[Docker]] / [[Vagrant]] / [[Serverspec]] / [[Prometheus]]
 
 ###### Tools
 
