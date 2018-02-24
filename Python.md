@@ -5,3 +5,5 @@
 [[list|Python-list]]
 
 [[Class|Python-Class]]
+
+[[CentOS上の環境構築|Python-CentOS]]
