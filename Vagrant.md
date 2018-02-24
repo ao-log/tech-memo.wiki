@@ -93,9 +93,20 @@ $ vagrant status
 $ vagrant halt
 ```
 
+# Vagrantfile
 
+```
+# ポートのマッピング
+config.vm.network "forwarded_port", guest: 80, host: 8080
 
+# IPアドレスの固定
+config.vm.network "private_network", ip: "192.168.33.10"
 
+# リソース
+config.vm.provider "libvirt" do |vb|
+  vb.memory = "1024"
+end
+```
 
 
 # 参考
