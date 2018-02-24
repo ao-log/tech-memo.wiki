@@ -28,11 +28,11 @@ Welcome to the tech-memo wiki!
 
 ###### Admin
 
-[[systemd]] / [[NetworkManager]] / [[firewalld]] / [[logrotate]] / [[Performance|Linux-Performance]]
+[[systemd]] / [[NetworkManager]] / [[firewalld]] / [[logrotate]] / [[Performance|Linux-Performance]] / [[chrony]]
 
 ###### Network Services
 
-[[chrony]] / [[bind9]]
+[[httpd]] / [[bind9]]
 
 ###### Commands
 
