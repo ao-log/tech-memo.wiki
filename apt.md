@@ -19,7 +19,7 @@ $ sudo apt purge [パッケージ]
 $ dpkg -l
 
 # パッケージが含むファイル一覧
-$ dpkg --listfiles [パッケージ名]
+$ dpkg --listfiles [パッケージ]
 
 # 鍵の一覧
 $ apt-key list
