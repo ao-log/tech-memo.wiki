@@ -1,6 +1,7 @@
 # インストール時に注意したこと
 
 Windows とのデュアルブートにした。
+Windows の高速ブートを無効化。
 DVD を焼き、UEFI の DVD からブートし、インストールする。(Legacy の　DVD からではない。)
 
 # インストール後
@@ -25,9 +26,20 @@ $ sudo apt-get upgrade
 $ sudo apt-get install fcitx-mozc
 ```
 
-### Google Chrome のインストール
+### Google Chrome
 
+```
+$ sudo apt-get install google-chrome-stable 
+```
 
+### LibraOffice
+
+```
+$ sudo apt-get install software-properties-common
+$ sudo add-apt-repository ppa:libreoffice/libreoffice-6-0 
+$ sudo apt update
+$ sudo apt upgrade
+```
 
 ### Docker 環境
 
