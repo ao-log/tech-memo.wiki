@@ -58,4 +58,4 @@ $ sudo apt install libvirt-bin
 
 usermod -aG libvirtd [ユーザ名]
 
-
+https://knowledge.sakura.ad.jp/2535/
