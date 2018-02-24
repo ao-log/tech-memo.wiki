@@ -51,3 +51,11 @@ $ vagrant box add centos/7 centos7.box
 $ vagrant up
 ```
 
+対応中
+
+$ sudo apt install qemu-kvm
+$ sudo apt install libvirt-bin
+
+usermod -aG libvirtd [ユーザ名]
+
+
