@@ -33,9 +33,16 @@ $ sudo apt-get install fcitx-mozc
 $ sudo apt-get install google-chrome-stable 
 ```
 
-### Docker 環境
+### Docker
 
 ```
 $ sudo apt-get install docker-compose
 $ sudo usermod -aG docker [ユーザ名]
+```
+
+### ファイルサーバ(samba)へのアクセス
+
+```
+$ apt-get install cifs-utils
+$ mount.cifs //192.168.11.XXX/Share /mnt/ -o username=[ユーザ名]
 ```
