@@ -15,13 +15,23 @@ DVD を焼き、UEFI の DVD からブートし、インストールする。(Le
 ### パッケージアップデート
 
 ```
-apt-get update
-apt-get upgrade
+$ sudo apt-get update
+$ sudo apt-get upgrade
 ```
 
 ### 日本語入力
 
 ```
-apt-get install fcitx-mozc
+$ sudo apt-get install fcitx-mozc
 ```
 
+### Google Chrome のインストール
+
+
+
+### Docker 環境
+
+```
+$ sudo apt-get install docker-compose
+$ sudo usermod -aG docker [ユーザ名]
+```
