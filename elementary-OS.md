@@ -47,3 +47,9 @@ $ sudo apt upgrade
 $ sudo apt-get install docker-compose
 $ sudo usermod -aG docker [ユーザ名]
 ```
+
+### Vagrant
+
+```
+$ sudo apt-get install vagrant
+```
