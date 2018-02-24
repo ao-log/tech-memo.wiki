@@ -176,7 +176,6 @@ $ docker-compose build
 
 このコマンドを実行すると、次の内容の処理が実行されます。
 
-* イメージがない場合は、ダウンロードして取得する。
 * Dockerfile の内容に従ってイメージのビルド。
 
 > 2018年2月3日時点ではここまで書いた手順でうまくいっています。なお、イメージのビルドは、PC 環境の違いやバージョン違いなどの理由ですんなり通らないことも多いので、トライアンドエラーで頑張らないといけない場合も結構あります。
@@ -205,7 +204,7 @@ DB との連携のため、rails の設定ファイルを編集します。
 default: &default
   adapter: postgresql
   encoding: unicode
-  host: db
+  host: postgres
   username: postgres
   password:
   pool: 5
@@ -222,6 +221,7 @@ test:
 DB を作成しておきます。
 
 ```
+$ docker-compose start postgres
 $ docker-compose run --rm web rails db:create
 ```
 
@@ -252,7 +252,7 @@ http://192.168.99.100:7000 にアクセスすると、pgweb のページを表�
 
 ### cloud9 v3 SDK
 
-http://192.168.99.100:9000 にアクセスすると、pgweb のページを表示できます。ユーザ名は「user」、パスワードは「password」です。
+http://192.168.99.100:9000 にアクセスすると、cloud9 のページを表示できます。ユーザ名は「user」、パスワードは「password」です。
 
 ![スクリーンショット 2018-02-03 18.27.07.png](https://qiita-image-store.s3.amazonaws.com/0/48133/873f1af1-3944-7dfb-5e9f-17d8f8772d73.png)
 
