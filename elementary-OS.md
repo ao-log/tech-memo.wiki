@@ -44,5 +44,5 @@ $ sudo usermod -aG docker [ユーザ名]
 
 ```
 $ apt-get install cifs-utils
-$ mount.cifs //192.168.11.XXX/Share /mnt/ -o username=[ユーザ名]
+$ mount.cifs //XX.XX.XX.XXX/Share /mnt/ -o username=[ユーザ名]
 ```
