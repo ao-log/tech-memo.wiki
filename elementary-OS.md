@@ -1,8 +1,9 @@
 # インストール時に注意したこと
 
 Windows とのデュアルブートにした。
-Windows の高速ブートを無効化。
-DVD を焼き、UEFI の DVD からブートし、インストールする。(Legacy の　DVD からではない。)
+
+* Windows の高速ブートを無効化。
+* DVD を焼き、UEFI の DVD からブートし、インストールする。(Legacy の　DVD からではない。)
 
 # インストール後
 
@@ -32,15 +33,6 @@ $ sudo apt-get install fcitx-mozc
 $ sudo apt-get install google-chrome-stable 
 ```
 
-### LibraOffice
-
-```
-$ sudo apt-get install software-properties-common
-$ sudo add-apt-repository ppa:libreoffice/libreoffice-6-0 
-$ sudo apt update
-$ sudo apt upgrade
-```
-
 ### Docker 環境
 
 ```
@@ -50,7 +42,9 @@ $ sudo usermod -aG docker [ユーザ名]
 
 ### Vagrant
 
+Virtualbox だと VM 作成時に PC がフリーズする事象が発生。
+そのため、KVM で構築する。(Virtualbox のバージョンを上げることでも解決できるらしいが)
+
 ```
-$ sudo apt-get install virtualbox
 $ sudo apt-get install vagrant
 ```
