@@ -26,10 +26,10 @@ $ git branch
 $ git checkout master
 
 // マージ
-$ git merge [ブランチ名]
+$ git merge ブランチ名
 
 // branch の削除
-$ git branch -d [ブランチ名]
+$ git branch -d ブランチ名
 ```
 
 # diff
@@ -39,7 +39,7 @@ $ git branch -d [ブランチ名]
 $ git diff
 
 // パスを付与するとそのパスのファイルのみが対象となる
-$ git diff [PATH]
+$ git diff PATH
 
 // 最新コミットと git add したものの差分
 $ git diff --cached
@@ -58,13 +58,13 @@ $ git diff HEAD
 
 ```
 // 指定したコミットとの差分
-$ git diff [COMMIT]
+$ git diff COMMIT
 
 // 最新コミットと、その一つ前のコミット間の差分
 $ git diff HEAD HEAD^
 
 // 2 つのコミット間の差分
-$ git diff [COMMIT1] [COMMIT2]
+$ git diff COMMIT1 COMMIT2
 ```
 
 # .gitignore
@@ -73,7 +73,7 @@ $ git diff [COMMIT1] [COMMIT2]
 その場合は、次のコマンドで　　Git のワーキングツリーから除外する。
 
 ```
-$ git rm --cached -r [PATH]
+$ git rm --cached -r PATH
 ```
 
 ##### 参考
