@@ -5,14 +5,14 @@ Homebrew ではパッケージのことを formula と呼ぶようだ。
 ##### formula の追加
 
 ```
-$ brew install [formula]
+$ brew install formula
 ```
 
 
 ##### formula の削除
 
 ```
-$ brew remove [formula]
+$ brew remove formula
 ```
 
 ##### formula 一覧
