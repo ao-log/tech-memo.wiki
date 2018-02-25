@@ -312,7 +312,7 @@ Are you sure? [yN] y ← y を入力し [Enter]
 $ docker volume ls
 
 // 削除
-$ docker volume rm [ボリューム名]
+$ docker volume rm ボリューム名
 ```
 
 
