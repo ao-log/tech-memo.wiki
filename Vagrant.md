@@ -1,6 +1,5 @@
 ## 前提
 
-* Vagrant, KVM をインストールしていること。
 * CPU が仮想化支援機能に対応していること。
 * BIOS で仮想化支援機能を有効化しておくこと。
 
@@ -27,7 +26,7 @@ $ sudo apt install libvirt-dev
 Vagrant を利用するユーザを libvirtd グループに属させます。
 
 ```
-$ sudo usermod -aG libvirtd [ユーザ名]
+$ sudo usermod -aG libvirtd ユーザ名
 ```
 
 
