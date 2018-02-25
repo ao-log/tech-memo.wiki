@@ -65,12 +65,12 @@ venv, virtualenv, Anaconda の使い分けは次の通りにしています。
 $ python3 -m venv 仮想環境名
 
 // 環境の有効化
-$ source [仮想環境名]/bin/activate
-([仮想環境名]) $ python --version
+$ source 仮想環境名/bin/activate
+(仮想環境名) $ python --version
 Python 3.6.4
 
 // 環境の無効化
-([仮想環境名]) $ deactivate
+(仮想環境名) $ deactivate
 ```
 
 ### virtualenv
