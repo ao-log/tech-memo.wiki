@@ -1,10 +1,10 @@
 
 ```shell
 # 検索
-$ apt search [query]
+$ apt search QUERY
 
 # パッケージインストール
-$ sudo apt-get install [パッケージ]
+$ sudo apt-get install パッケージ
 
 # パッケージの管理 DB を更新。パッケージの更新はしない。
 $ sudo apt update
@@ -13,19 +13,19 @@ $ sudo apt update
 $ sudo apt upgrade
 
 # パッケージの削除（設定ファイルも含めて）
-$ sudo apt purge [パッケージ]
+$ sudo apt purge パッケージ
 
 # パッケージ一覧
 $ dpkg -l
 
 # パッケージが含むファイル一覧
-$ dpkg --listfiles [パッケージ]
+$ dpkg --listfiles パッケージ
 
 # 鍵の一覧
 $ apt-key list
 
 # 鍵の削除
-$ sudo apt-key del [key]
+$ sudo apt-key del KEY
 ```
 
 # 参考
