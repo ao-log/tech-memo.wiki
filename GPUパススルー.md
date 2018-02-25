@@ -93,7 +93,7 @@ GRUB_CMDLINE_LINUX="... pci-stub.ids=10de:11fa"
 先ほど作成した XML ファイルを指定し、アタッチ。
 
 ```
-# virsh attach-device [domain] [file] --persistent
+# virsh attach-device ドメイン XMLファイル --persistent
 ```
 
 ### 仮想ゲスト側の作業
