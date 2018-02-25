@@ -44,7 +44,7 @@ LC_IDENTIFICATION=ja_JP.UTF-8
 LC_ALL=
 ```
 
-```python3 -m venv --without-pip [環境名]``` でもいいようだ。
+```python3 -m venv --without-pip 環境名``` でもいいようだ。
 
 [参考:stackoverflow](https://stackoverflow.com/questions/24123150/pyvenv-3-4-returned-non-zero-exit-status-1)
 
