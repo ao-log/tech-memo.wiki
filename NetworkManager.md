@@ -2,40 +2,43 @@
 オプションは省略できるが、かぶった場合（s - status, show、d - down, delete）に
 意図した通りのオプションが選ばれない場合があるので注意。
 
-```
-デバイス一覧
+```shell-session
+// デバイス一覧
 # nmcli device
 
-デバイスの接続
+// デバイスの接続
 # nmcli device connect デバイス名
 
-デバイスの切断
+// デバイスの切断
 # nmcli device disconnect デバイス名
 
-コネクションの一覧
+// コネクションの一覧
 # nmcli connection show
 
-コネクションの詳細表示
+// コネクションの詳細表示
 # nmcli connection show コネクション名
 
-ifup
+// ifup
 # nmcli connection up コネクション名
 
-ifdown
+// ifdown
 # nmcli connection down コネクション名
 ```
 
 ```
-コネクション名変更(この例だと System eth0 → eth0)
+// コネクション名変更(この例だと System eth0 → eth0)
 # nmcli con mod "System eth0" connection.id eth0
 
-IPv4 アドレス変更
+// IPv4 アドレス変更
 # nmcli con mod コネクション名 ipv4.addresses アドレス
 
-アドレス設定方法。Static or DHCP。
+// アドレス設定方法。Static or DHCP。
 # nmcli con mod コネクション名 ipv4.method [manual|auto]
 
-設定を消す場合には - (マイナス)をつける。
+// インタフェースを OS 起動時に有効化。
+# nmcli con mod コネクション名 connection.autoconnect yes
+
+// 設定を消す場合には - (マイナス)をつける。
 # nmcli con mod コネクション名 -ipv4.gateway 192.168.0.254
 ```
 
