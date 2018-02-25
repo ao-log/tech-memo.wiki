@@ -25,32 +25,32 @@ systemd についてのサーバ構築、運用時によく使うコマンド、
 
 ```shell-session
 // 自動起動の有効化
-# systemctl enable [サービス名]
+# systemctl enable サービス名
 
 // 自動起動の無効化
-# systemctl disable [サービス名]
+# systemctl disable サービス名
 
 // 自動起動が有効になっているか確認
-# systemctl is-enabled [サービス名]
+# systemctl is-enabled サービス名
 ```
 
 ### サービスの起動、停止
 
 ```shell-session
 // サービスが実行中かどうかの確認
-# systemctl is-active [サービス名]
+# systemctl is-active サービス名
 
 // サービスの稼動状況確認
-# systemctl status [サービス名]
+# systemctl status サービス名
 
 // サービスの開始
-# systemctl start [サービス名]
+# systemctl start サービス名
 
 // サービスの停止
-# systemctl stop [サービス名]
+# systemctl stop サービス名
 
 // サービスの再起動
-# systemctl restart [サービス名]
+# systemctl restart サービス名
 ```
 
 ### ログの確認
@@ -58,7 +58,7 @@ systemd についてのサーバ構築、運用時によく使うコマンド、
 あるサービスのログだけを見たい時は、次のコマンドを実行します。
 
 ```
-# journalctl -u [サービス名]
+# journalctl -u サービス名
 ```
 
 ### 設定ファイルの確認
@@ -171,10 +171,10 @@ After=network.target sshd-keygen.service
 
 ```shell-session
 // 指定したサービスの先に起動する Unit
-# systemctl list-dependencies [サービス名] --after
+# systemctl list-dependencies サービス名 --after
 
 // 指定したサービスの後に起動する Unit
-# systemctl list-dependencies [サービス名] --before
+# systemctl list-dependencies サービス名 --before
 ```
 
 
