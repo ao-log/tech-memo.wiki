@@ -37,12 +37,12 @@ $ sudo apt-get install google-chrome-stable
 
 ```
 $ sudo apt-get install docker-compose
-$ sudo usermod -aG docker [ユーザ名]
+$ sudo usermod -aG docker ユーザ名
 ```
 
 ### ファイルサーバ(samba)へのアクセス
 
 ```
 $ apt-get install cifs-utils
-$ mount.cifs //XX.XX.XX.XXX/Share /mnt/ -o username=[ユーザ名]
+$ mount.cifs //XX.XX.XX.XXX/Share /mnt/ -o username=ユーザ名
 ```
