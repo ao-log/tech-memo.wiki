@@ -36,7 +36,7 @@ trusted (active)
 なお、外部公開しているインタフェースを trusted にしてはいけない。ただし、クラウドサービスなど上流でフィルタリングしている場合は trusted でもよい。
 
 ```
-# firewall-cmd --permenent --zone=trusted --change-interface=[インタフェース名]
+# firewall-cmd --permenent --zone=trusted --change-interface=インタフェース名
 ```
 
 ##### サービスへの接続許可
