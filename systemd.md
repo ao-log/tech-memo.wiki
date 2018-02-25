@@ -85,6 +85,8 @@ After=network.target sshd-keygen.service
 デーモン化したいスクリプトを ```/opt/sample.sh``` とすると…次の通りサービス起動に関する設定ファイルを書きます。
 ※ graphical.target の場合は、WantedBy の行を graphical.target に書きかえてください。
 
+・/etc/systemd/system/sample.service
+
 ```ini:/etc/systemd/system/sample.service
 [Unit]
 Description = sample daemon
