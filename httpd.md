@@ -1,5 +1,4 @@
 
-
 # 環境
 
 CentOS 7.4
@@ -74,10 +73,9 @@ https://www.ssllabs.com/ssltest/index.html
 http://www.intellilink.co.jp/article/pcidss/18.html
 
 ```
-
-### 高セキュリティ型 (TLSv1.2 のみ有効)
+// 高セキュリティ型 (TLSv1.2 のみ有効)
 SSLProtocol TLSv1.2
-# TLS1.1, 1.2 のみ有効
+// TLS1.1, 1.2 のみ有効
 SSLProtocol All -SSLv2 -SSLv3 -TLSv1
 ```
 
