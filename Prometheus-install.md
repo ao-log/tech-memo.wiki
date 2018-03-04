@@ -55,6 +55,8 @@ prometheus に先ほど設定したデータソースを指定。
 
 同じ作業を 22 でも行う。
 
+[参考:Prometheus + cAdvisor + GrafanaでDockerコンテナごとのリソースを可視化する](http://poyo.hatenablog.jp/entry/2017/03/01/010310)
+
 # Ubuntu 系の場合
 
 node-exporter も入る。
