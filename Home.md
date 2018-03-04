@@ -36,9 +36,11 @@ Welcome to the tech-memo wiki!
 
 ###### Commands
 
-[[dstat]] / [[sar]]
+[[dstat]] / [[sar]] / [[yum rpm]]
 
 ###### Others
+
+[[Linux memo]]
 
 [[GPUパススルー]]
 
