@@ -1,3 +1,9 @@
+Yum について、よく使うコマンド、設定をまとめました。
+
+# 想定環境
+
+RHEL 7, CentOS 7
+
 # yum コマンド関連
 
 ### パッケージアップデート
@@ -14,9 +20,6 @@ OS インストール後は、セキュリティパッチを適用するため�
 // セキュリティ更新を含むアップデートのみ(セキュリティに関するアップデートを行い、最新にする)
 # yum update --security
 ```
-
-[RHEL システム管理者のガイド: 8.1.2. パッケージの更新](https://access.redhat.com/documentation/ja-jp/red_hat_enterprise_linux/7/html/system_administrators_guide/ch-yum#sec-Updating_Packages}
-
 
 ### 使うリポジトリを指定したインストール
 
@@ -48,7 +51,6 @@ OS インストール後は、セキュリティパッチを適用するため�
 
 ```
 // パッケージ未インストールの場合にも一覧取得可能
-# yum install yum-utils
 # repoquery --list パッケージ名
 ```
 
@@ -58,7 +60,9 @@ OS インストール後は、セキュリティパッチを適用するため�
 # yum remove パッケージ名
 ```
 
-### キャッシュの消去。古い不正な情報が残っていて、インストール失敗する場合に実行する。
+### キャッシュの消去
+
+古い不正な情報が残っていて、インストール失敗する場合に実行する場合に使用。
 
 ```
 yum clean all
@@ -69,7 +73,8 @@ yum clean all
 ```
 # yum history
 
-// undo もできる…が、今の時代なら、仮想マシンのスナップショットや、Immutable Infrastructure のようなサーバ管理をしたほうがよいかも。
+// undo もできる…が、今の時代なら、仮想マシンのスナップショットや、
+// Immutable Infrastructure のようなサーバ管理をしたほうがよいかも。
 # yum history undo 履歴番号
 ```
 
@@ -137,10 +142,10 @@ proxy=http://proxy.example.com:8080
 ISO ファイルをマウントする。
 
 ```
-$ cp mount_dir/media.repo /etc/yum.repos.d/new.repo
+$ cp mount_dir/media.repo /etc/yum.repos.d/dvd.repo
 ```
 
-```/etc/yum.repos.d/new.repo``` ファイルを編集。
+```/etc/yum.repos.d/dvd.repo``` ファイルを編集。
 
 ```
 baseurl=file:///mount_dir
