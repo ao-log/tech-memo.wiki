@@ -6,6 +6,15 @@ node-exporter も入る。
 # apt install prometheus
 ```
 
+##### grafana
+
+```
+# apt install grafana
+```
+
+admin:admin でログイン
+
+
 # RHEL 系の場合
 
 ## Prometheus Server
