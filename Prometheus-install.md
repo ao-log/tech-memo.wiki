@@ -1,5 +1,14 @@
+# Ubuntu 系の場合
 
-# Prometheus Server
+node-exporter も入る。
+
+```
+# apt install prometheus
+```
+
+# RHEL 系の場合
+
+## Prometheus Server
 
 ### インストーラの入手
 
@@ -21,7 +30,7 @@ $ cd prometheus-*
 $ ./prometheus --config.file=prometheus.yml 
 ```
 
-# exporter
+## exporter
 
 バイナリ版を使用
 https://prometheus.io/download/#node_exporter
