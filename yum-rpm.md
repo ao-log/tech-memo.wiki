@@ -1,4 +1,4 @@
-### yum コマンド
+### yum
 
 ##### パッケージアップデート
 
@@ -66,6 +66,15 @@ OS インストール後は、セキュリティパッチを適用するため�
 
 // 全て
 # yum repolist all
+```
+
+##### リポジトリの有効化/無効化
+
+```
+// 有効化
+# yum-config-manager --enable epel-source
+// 無効化
+# yum-config-manager --disable epel-source
 ```
 
 ##### メタ情報の消去。メタ情報が不正になっていて、インストール失敗する場合に実行する。
