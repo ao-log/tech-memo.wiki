@@ -1,3 +1,60 @@
+# Docker の場合
+
+### Docker Compose
+
+```
+$ cat docker-compose.yaml 
+version: '2'
+
+services:
+  prometheus:
+    image: prom/prometheus
+    ports:
+      - 9090:9090
+    volumes:
+      - ./etc/prometheus.yml:/etc/prometheus/prometheus.yml
+
+  node-exporter:
+    image: prom/node-exporter
+    ports:
+      - 9100:9100
+
+  grafana:
+    image: grafana/grafana
+    ports:
+      - 3000:3000
+```
+
+### Grafana
+
+##### ログイン
+
+admin:admin でログインする。
+
+##### パスワード変更
+
+[Configration] → [Server Admin]
+
+##### データソース
+
+[Configration] → [Data Sources]
+
+##### Dashboard
+
+ここから探す。
+https://grafana.com/dashboards
+
+395番 Docker Host & Container Overview
+https://grafana.com/dashboards/395
+22 番 Node exporter single server
+https://grafana.com/dashboards/22
+
+[Create] → [Import]
+Grafana.com Dashboard に 395 を入力。
+prometheus に先ほど設定したデータソースを指定。
+
+同じ作業を 22 でも行う。
+
 # Ubuntu 系の場合
 
 node-exporter も入る。
@@ -5,15 +62,6 @@ node-exporter も入る。
 ```
 # apt install prometheus
 ```
-
-##### grafana
-
-```
-# apt install grafana
-```
-
-admin:admin でログイン
-
 
 # RHEL 系の場合
 
