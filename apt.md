@@ -4,7 +4,7 @@
 $ apt search QUERY
 
 # パッケージインストール
-$ sudo apt-get install パッケージ
+$ sudo apt install パッケージ
 
 # パッケージの管理 DB を更新。パッケージの更新はしない。
 $ sudo apt update
