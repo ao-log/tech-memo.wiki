@@ -17,32 +17,39 @@ Windows とのデュアルブートにした。
 ### パッケージアップデート
 
 ```
-$ sudo apt-get update
-$ sudo apt-get upgrade
+$ sudo apt update
+$ sudo apt upgrade
 ```
 
 ### 日本語入力
 
 ```
-$ sudo apt-get install fcitx-mozc
+$ sudo apt install fcitx-mozc
 ```
 
 ### Google Chrome
 
 ```
-$ sudo apt-get install google-chrome-stable 
+$ sudo apt install google-chrome-stable 
 ```
 
 ### Docker
 
 ```
-$ sudo apt-get install docker-compose
+$ sudo apt install docker-compose
 $ sudo usermod -aG docker ユーザ名
 ```
+
+### Ansible
+
+```
+$ sudo apt install ansible
+```
+
 
 ### ファイルサーバ(samba)へのアクセス
 
 ```
-$ apt-get install cifs-utils
+$ apt install cifs-utils
 $ mount.cifs //XX.XX.XX.XXX/Share /mnt/ -o username=ユーザ名
 ```
