@@ -30,6 +30,8 @@ Welcome to the tech-memo wiki!
 
 [[systemd]] / [[NetworkManager]] / [[firewalld]] / [[logrotate]] / [[Performance|Linux-Performance]] / [[chrony]]
 
+[[libvirt]] / [[GPUパススルー]]
+
 ###### Network Services
 
 [[httpd]] / [[bind9]]
@@ -41,8 +43,6 @@ Welcome to the tech-memo wiki!
 ###### Others
 
 [[Linux memo]]
-
-[[GPUパススルー]]
 
 [[elementary OS]] / [[apt]]
 
