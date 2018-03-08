@@ -60,6 +60,12 @@ $ sudo usermod -aG docker ユーザ名
 $ sudo apt install ansible
 ```
 
+### WireShark
+
+```
+$ sudo apt install wireshark
+```
+
 ### ファイルサーバ(samba)へのアクセス
 
 ```
