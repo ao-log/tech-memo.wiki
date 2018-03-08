@@ -33,6 +33,20 @@ $ sudo apt install fcitx-mozc
 $ sudo apt install google-chrome-stable 
 ```
 
+### LibraOffice
+
+https://ja.libreoffice.org/
+
+### atom
+
+markdown-preview はデフォルトで入っている。
+
+```
+$ sudo add-apt-repository ppa:webupd8team/atom
+$ sudo apt-get update
+$ sudo apt-get install atom
+```
+
 ### Docker
 
 ```
@@ -44,16 +58,6 @@ $ sudo usermod -aG docker ユーザ名
 
 ```
 $ sudo apt install ansible
-```
-
-### atom
-
-markdown-preview はデフォルトで入っている。
-
-```
-$ sudo add-apt-repository ppa:webupd8team/atom
-$ sudo apt-get update
-$ sudo apt-get install atom
 ```
 
 ### ファイルサーバ(samba)へのアクセス
