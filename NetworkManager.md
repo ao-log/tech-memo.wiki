@@ -17,6 +17,8 @@
 
 // コネクションの詳細表示
 # nmcli connection show コネクション名
+// 詳細表示。ipv4 の出力のみ。
+# nmcli -fields ipv4 c show コネクション名
 
 // ifup
 # nmcli connection up コネクション名
