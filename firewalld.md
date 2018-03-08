@@ -65,7 +65,13 @@ $ cat /usr/lib/firewalld/services/http.xml
 # firewall-cmd --permenent --zone=public --add-rich-rule="rule family=ipv4 source address=[SRC ADDRESS] port port=500 protocol=udp accept"
 ```
 
-##### ポートフォワード
+##### 設定の反映
+
+```
+# firewall-cmd --reload
+```
+
+### ポートフォワード
 
 以下のように接続元サーバから中継サーバを通して転送先サーバへポートフォワードする場合を考える。
 接続元サーバからは中継サーバの yy 番ポートに接続すれば、転送先サーバのポート xx に転送されるようにする。
@@ -87,11 +93,7 @@ internalゾーンに属するインタフェース
 # firewall-cmd --reload
 ```
 
-### 設定の反映
 
-```
-# firewall-cmd --reload
-```
 
 # 参考
 
