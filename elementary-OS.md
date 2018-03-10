@@ -47,6 +47,10 @@ $ sudo apt-get update
 $ sudo apt-get install atom
 ```
 
+### Pycharm
+
+https://www.jetbrains.com/pycharm/
+
 ### Docker
 
 ```
