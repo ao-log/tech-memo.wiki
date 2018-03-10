@@ -47,6 +47,10 @@ $ sudo apt-get update
 $ sudo apt-get install atom
 ```
 
+### Python 関連
+
+$ sudo apt install virtualenv
+
 ### Pycharm
 
 https://www.jetbrains.com/pycharm/
