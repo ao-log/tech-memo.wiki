@@ -49,7 +49,10 @@ $ sudo apt-get install atom
 
 ### Python 関連
 
+$ sudo apt install python-pip
 $ sudo apt install virtualenv
+
+注: 原則、仮想環境上に Python パッケージを追加する。
 
 ### Pycharm
 
