@@ -4,7 +4,7 @@ Welcome to the tech-memo wiki!
 
 ###### Infrastructure
 
-[[Docker]] / [[Vagrant]] / [[Ansible]] / [[Serverspec]] / [[Prometheus]]
+[[Docker]] / [[Ansible]] / [[Serverspec]] / [[Prometheus]]
 
 ###### Language, Framework
 
