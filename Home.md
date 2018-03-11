@@ -28,25 +28,3 @@ Welcome to the tech-memo wiki!
 
 [[twitter]]
 
-## Linux
-
-###### Admin
-
-[[systemd]] / [[NetworkManager]] / [[firewalld]] / [[logrotate]] / [[Performance|Linux-Performance]] / [[chrony]]
-
-[[libvirt]] / [[GPUパススルー]]
-
-###### Network Services
-
-[[httpd]] / [[bind9]]
-
-###### Commands
-
-[[dstat]] / [[sar]] / [[yum rpm]]
-
-###### Others
-
-[[Linux memo]]
-
-[[elementary OS]] / [[apt]]
-
