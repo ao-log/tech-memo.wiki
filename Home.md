@@ -6,10 +6,6 @@ Welcome to the tech-memo wiki!
 
 [[Docker]] / [[Vagrant]] / [[Ansible]] / [[Serverspec]] / [[Prometheus]]
 
-###### Tools
-
-[[Git]] / [[GitHub]] / [[Homebrew]] / [[Vim]]
-
 ###### Language, Framework
 
 [[Python]] / [[Anaconda]]
