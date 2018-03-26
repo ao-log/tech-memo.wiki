@@ -5,16 +5,3 @@ Welcome to the tech-memo wiki!
 ###### Infrastructure
 
 [[Docker]] / [[Serverspec]] / [[Prometheus]]
-
-###### Language, Framework
-
-[[Python]] / [[Anaconda]]
-
-[[Ruby]] / [[Rails]]
-
-[[Bootstrap]]
-
-###### API
-
-[[twitter]]
-
