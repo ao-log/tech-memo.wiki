@@ -12,6 +12,8 @@ $ docker run -dti --name centos centos bash
 
 # コンテナに接続
 $ docker exec -ti centos bash
+もしくは
+$ docker attach コンテナID
 
 # 稼動状況確認 (停止したコンテナも見たい場合は、ps -a とする)
 $ docker ps
