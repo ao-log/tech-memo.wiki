@@ -4,4 +4,4 @@ Welcome to the tech-memo wiki!
 
 ###### Infrastructure
 
-[[Docker]] / [[Serverspec]] / [[Prometheus]]
+[[Serverspec]] / [[Prometheus]]
